@@ -6,6 +6,7 @@ import urllib.parse
 import datetime
 import time
 import re
+import ipaddress
 try:
     from .tvbox import render
 except ImportError:
@@ -47,6 +48,25 @@ def write(name, content):
     temp.write_text(content, encoding="utf-8")
     temp.replace(target)
 
+def classify(rows):
+    groups = {}
+    for url, info in rows.items():
+        match = re.search(r'tvg-country="([^"]+)"', info)
+        if match:
+            for country in re.split(r'[,;]', match.group(1)):
+                country = country.strip().upper()
+                if re.fullmatch(r'[A-Z]{2}', country):
+                    groups.setdefault(country.lower(), {})[url] = info
+        try:
+            ip = ipaddress.ip_address(urllib.parse.urlsplit(url).hostname)
+            groups.setdefault("ipv"+str(ip.version), {})[url] = info
+        except (ValueError, TypeError):
+            pass
+    return groups
+
+def playlist(rows):
+    return "#EXTM3U\n"+"\n".join(info+"\n"+url for url,info in rows.items())+"\n"
+
 def main():
     config = json.loads((ROOT / "config/sources.json").read_text(encoding="utf-8"))
     rows = {}
@@ -67,10 +87,15 @@ def main():
             report.append({"name":source["name"],"status":"failed","error":type(error).__name__})
     # Do not overwrite prior good output on partial or complete failures.
     published = bool(rows) and all(r["status"]=="playlist_received" for r in report)
+    categories = {}
     if published:
+        for group, entries in classify(rows).items():
+            write(group+".m3u", playlist(entries))
+            categories[group] = len(entries)
+        write("categories.json", json.dumps(categories, indent=2)+"\n")
         write("live.m3u", "#EXTM3U\n"+"\n".join(info+"\n"+url for url,info in rows.items())+"\n")
         write("live.txt", "\n".join(info.rsplit(",",1)[-1].replace(",", " ") + "," + url for url,info in rows.items())+"\n")
-    write("status.json", json.dumps({"updated_utc":datetime.datetime.now(datetime.timezone.utc).isoformat(),"published":published,"unique_urls":len(rows),"sources":report,"pending":config.get("pending",[]),"note":"Playlist fetch only; stream playback and rights require separate verification."},ensure_ascii=False,indent=2)+"\n")
+    write("status.json", json.dumps({"updated_utc":datetime.datetime.now(datetime.timezone.utc).isoformat(),"published":published,"unique_urls":len(rows),"sources":report,"categories":categories,"pending":config.get("pending",[]),"note":"Playlist fetch only; stream playback and rights require separate verification."},ensure_ascii=False,indent=2)+"\n")
 
 if __name__ == "__main__":
     main()
