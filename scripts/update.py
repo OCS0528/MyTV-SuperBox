@@ -9,8 +9,10 @@ import re
 import ipaddress
 try:
     from .tvbox import render
+    from .health import probe
 except ImportError:
     from tvbox import render
+    from health import probe
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 OUT = ROOT / "docs"
@@ -87,6 +89,10 @@ def main():
             report.append({"name":source["name"],"status":"failed","error":type(error).__name__})
     # Do not overwrite prior good output on partial or complete failures.
     published = bool(rows) and all(r["status"]=="playlist_received" for r in report)
+    health = []
+    for url, info in list(rows.items())[:20]:
+        health.append({"name":info.rsplit(",",1)[-1], **probe(url, {"voa-ingest.akamaized.net"})})
+    write("health.json", json.dumps(health, ensure_ascii=False, indent=2)+"\n")
     categories = {}
     if published:
         for group, entries in classify(rows).items():
@@ -95,7 +101,7 @@ def main():
         write("categories.json", json.dumps(categories, indent=2)+"\n")
         write("live.m3u", "#EXTM3U\n"+"\n".join(info+"\n"+url for url,info in rows.items())+"\n")
         write("live.txt", "\n".join(info.rsplit(",",1)[-1].replace(",", " ") + "," + url for url,info in rows.items())+"\n")
-    write("status.json", json.dumps({"updated_utc":datetime.datetime.now(datetime.timezone.utc).isoformat(),"published":published,"unique_urls":len(rows),"sources":report,"categories":categories,"pending":config.get("pending",[]),"note":"Playlist fetch only; stream playback and rights require separate verification."},ensure_ascii=False,indent=2)+"\n")
+    write("status.json", json.dumps({"updated_utc":datetime.datetime.now(datetime.timezone.utc).isoformat(),"published":published,"unique_urls":len(rows),"sources":report,"categories":categories,"health":health,"pending":config.get("pending",[]),"note":"Manifest checks are not playback tests. Only approved hosts are probed."},ensure_ascii=False,indent=2)+"\n")
 
 if __name__ == "__main__":
     main()
