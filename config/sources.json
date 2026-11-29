@@ -1,0 +1,33 @@
+{
+  "sources": [],
+  "pending": [
+    "饭太硬",
+    "肥猫",
+    "摸鱼儿",
+    "王二小放牛娃",
+    "哈基米",
+    "动漫城",
+    "俊佬",
+    "道长",
+    "南风",
+    "菜妮丝",
+    "HG",
+    "dxawi",
+    "小盒子",
+    "香雅情",
+    "宝盒VIP",
+    "真心",
+    "高天流云",
+    "分享",
+    "短剧",
+    "东篱",
+    "嗷呜",
+    "L佬",
+    "苹果CMS",
+    "星光影库",
+    "游魂",
+    "潇洒",
+    "拾光"
+  ],
+  "notes": "Add only documented authorized playlist sources. Each entry requires name, url, permission and enabled=true. Pending names are not active subscriptions."
+}
