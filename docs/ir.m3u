@@ -1,0 +1,3 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="VoATVPersian.us@SD" tvg-name="VOA Persian TV" tvg-logo="https://ir.voanews.com/Content/responsive/VOA/img/webApp/ico-192x192.png" tvg-country="IR" tvg-language="Persian" group-title="IR | News",VOA Persian TV
+https://voa-ingest.akamaized.net/hls/live/2033876/tvmc07/playlist.m3u8
