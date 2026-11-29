@@ -6,7 +6,10 @@ import urllib.parse
 import datetime
 import time
 import re
-from tvbox import render
+try:
+    from .tvbox import render
+except ImportError:
+    from tvbox import render
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 OUT = ROOT / "docs"
