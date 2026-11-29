@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-11-29T16:00:48.176328+00:00",
+  "updated_utc": "2026-11-29T16:08:16.583763+00:00",
   "published": true,
   "unique_urls": 2,
   "sources": [
@@ -7,13 +7,25 @@
       "name": "Biskyt — documented legal live TV",
       "status": "playlist_received",
       "count": 2,
-      "seconds": 0.09
+      "seconds": 0.12
     }
   ],
   "categories": {
     "cn": 1,
     "ir": 1
   },
+  "health": [
+    {
+      "name": "VOA Chinese TV",
+      "status": "manifest_reachable",
+      "seconds": 0.511
+    },
+    {
+      "name": "VOA Persian TV",
+      "status": "manifest_reachable",
+      "seconds": 0.471
+    }
+  ],
   "pending": [
     "饭太硬",
     "肥猫",
@@ -43,5 +55,5 @@
     "潇洒",
     "拾光"
   ],
-  "note": "Playlist fetch only; stream playback and rights require separate verification."
+  "note": "Manifest checks are not playback tests. Only approved hosts are probed."
 }
