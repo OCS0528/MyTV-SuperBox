@@ -1,0 +1,71 @@
+"""Generate subscriptions from explicitly approved public M3U sources."""
+import json
+import pathlib
+import urllib.request
+import urllib.parse
+import datetime
+import time
+import re
+
+ROOT = pathlib.Path(__file__).resolve().parents[1]
+OUT = ROOT / "docs"
+OUT.mkdir(exist_ok=True)
+
+def parse_m3u(body):
+    if not body.lstrip().startswith("#EXTM3U"):
+        raise ValueError("Not an M3U playlist")
+    if "#EXT-X-" in body:
+        raise ValueError("HLS media manifest, not a channel list")
+    pending = None
+    for line in body.splitlines():
+        line = line.strip()
+        if line.startswith("#EXTINF:"):
+            pending = line
+        elif line and not line.startswith("#"):
+            if pending and urllib.parse.urlsplit(line).scheme in ("http", "https"):
+                yield pending, line
+            pending = None
+
+def fetch(url):
+    if urllib.parse.urlsplit(url).scheme != "https":
+        raise ValueError("HTTPS required for source")
+    req = urllib.request.Request(url, headers={"User-Agent": "MyTV-SuperBox/0.1"})
+    start = time.monotonic()
+    with urllib.request.urlopen(req, timeout=20) as response:
+        data = response.read(4_000_001)
+    if len(data) > 4_000_000:
+        raise ValueError("Playlist too large")
+    return data.decode("utf-8-sig"), round(time.monotonic()-start, 2)
+
+def write(name, content):
+    target = OUT / name
+    temp = target.with_suffix(target.suffix+".tmp")
+    temp.write_text(content, encoding="utf-8")
+    temp.replace(target)
+
+def main():
+    config = json.loads((ROOT / "config/sources.json").read_text(encoding="utf-8"))
+    rows = {}
+    report = []
+    for source in config["sources"]:
+        if not source.get("enabled") or not source.get("permission"):
+            continue
+        try:
+            body, elapsed = fetch(source["url"])
+            entries = list(parse_m3u(body))
+            if not entries:
+                raise ValueError("Empty playlist")
+            for info, url in entries:
+                rows.setdefault(url, info)
+            report.append({"name":source["name"],"status":"playlist_received","count":len(entries),"seconds":elapsed})
+        except Exception as error:
+            report.append({"name":source["name"],"status":"failed","error":type(error).__name__})
+    # Do not overwrite prior good output on partial or complete failures.
+    published = bool(rows) and all(r["status"]=="playlist_received" for r in report)
+    if published:
+        write("live.m3u", "#EXTM3U\n"+"\n".join(info+"\n"+url for url,info in rows.items())+"\n")
+        write("live.txt", "\n".join(info.rsplit(",",1)[-1].replace(",", " ") + "," + url for url,info in rows.items())+"\n")
+    write("status.json", json.dumps({"updated_utc":datetime.datetime.now(datetime.timezone.utc).isoformat(),"published":published,"unique_urls":len(rows),"sources":report,"pending":config.get("pending",[]),"note":"Playlist fetch only; stream playback and rights require separate verification."},ensure_ascii=False,indent=2)+"\n")
+
+if __name__ == "__main__":
+    main()
