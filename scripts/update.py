@@ -6,6 +6,7 @@ import urllib.parse
 import datetime
 import time
 import re
+from tvbox import render
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 OUT = ROOT / "docs"
@@ -47,8 +48,9 @@ def main():
     config = json.loads((ROOT / "config/sources.json").read_text(encoding="utf-8"))
     rows = {}
     report = []
+    write("multi.json", render(config["sources"])+"\n")
     for source in config["sources"]:
-        if not source.get("enabled") or not source.get("permission"):
+        if not source.get("enabled") or not source.get("permission") or source.get("format", "m3u") != "m3u":
             continue
         try:
             body, elapsed = fetch(source["url"])
