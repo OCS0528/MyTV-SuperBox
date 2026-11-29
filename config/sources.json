@@ -1,5 +1,13 @@
 {
-  "sources": [],
+  "sources": [
+    {
+      "name": "Biskyt — documented legal live TV",
+      "url": "https://biskyt.github.io/legalFreeIPTVplaylist/live.m3u",
+      "format": "m3u",
+      "enabled": true,
+      "permission": "Upstream publishes rights evidence per entry: https://biskyt.github.io/legalFreeIPTVplaylist/credits.html; public link aggregation only, subject to underlying rights and takedown."
+    }
+  ],
   "pending": [
     "饭太硬",
     "肥猫",
