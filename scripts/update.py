@@ -7,6 +7,7 @@ import datetime
 import time
 import re
 import ipaddress
+import hashlib
 try:
     from .tvbox import render
     from .health import probe
@@ -69,6 +70,23 @@ def classify(rows):
 def playlist(rows):
     return "#EXTM3U\n"+"\n".join(info+"\n"+url for url,info in rows.items())+"\n"
 
+def vod_catalog(rows, report):
+    items = []
+    for url, info in rows.items():
+        # Locate the first comma outside quoted attribute values.
+        parts = re.split(r',(?=(?:[^"]*"[^"]*")*[^"]*$)', info, maxsplit=1)
+        attrs = dict(re.findall(r'([\w-]+)="([^"]*)"', parts[0]))
+        items.append({
+            "id": hashlib.sha256(url.encode()).hexdigest()[:24],
+            "title": parts[1].strip() if len(parts)>1 else attrs.get("tvg-name", ""),
+            "category": attrs.get("group-title", "Unclassified"),
+            "poster": attrs.get("tvg-logo", ""),
+            "url": url,
+            "attributes": attrs,
+            "original": info
+        })
+    return {"schema":"mytv-vod-1","count":len(items),"sources":report,"items":items}
+
 def update_vod(sources):
     rows, report = {}, []
     for source in sources:
@@ -87,6 +105,7 @@ def update_vod(sources):
     published = bool(rows) and all(r["status"]=="playlist_received" for r in report)
     if published:
         write("vod.m3u", playlist(rows))
+        write("vod.json", json.dumps(vod_catalog(rows, report), ensure_ascii=False, indent=2)+"\n")
     return {"published":published,"count":len(rows),"sources":report}
 
 def main():
