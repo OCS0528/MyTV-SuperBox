@@ -1,5 +1,5 @@
 {
-  "count": 63,
+  "count": 93,
   "records": [
     {
       "id": "single-1",
@@ -7,7 +7,9 @@
       "category": "single",
       "enabled": false,
       "review": "pending",
-      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources."
+      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources.",
+      "url": "http://www.饭太硬.net/tv",
+      "origin": "original"
     },
     {
       "id": "single-2",
@@ -15,7 +17,9 @@
       "category": "single",
       "enabled": false,
       "review": "pending",
-      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources."
+      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources.",
+      "url": "http://肥猫.net",
+      "origin": "original"
     },
     {
       "id": "single-3",
@@ -23,7 +27,9 @@
       "category": "single",
       "enabled": false,
       "review": "pending",
-      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources."
+      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources.",
+      "url": "http://我不是.摸鱼儿.top",
+      "origin": "original"
     },
     {
       "id": "single-4",
@@ -31,7 +37,9 @@
       "category": "single",
       "enabled": false,
       "review": "pending",
-      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources."
+      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources.",
+      "url": "http://tvbox.王二小放牛娃.top",
+      "origin": "original"
     },
     {
       "id": "single-5",
@@ -39,7 +47,9 @@
       "category": "single",
       "enabled": false,
       "review": "pending",
-      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources."
+      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources.",
+      "url": "https://9280.kstore.vip/newwex.json",
+      "origin": "original"
     },
     {
       "id": "single-6",
@@ -47,7 +57,9 @@
       "category": "single",
       "enabled": false,
       "review": "pending",
-      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources."
+      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources.",
+      "url": "https://17264.kstore.space/哈基米.png",
+      "origin": "original"
     },
     {
       "id": "single-7",
@@ -55,7 +67,9 @@
       "category": "single",
       "enabled": false,
       "review": "pending",
-      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources."
+      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources.",
+      "url": "https://www.yingm.cc/dm/dm.json",
+      "origin": "original"
     },
     {
       "id": "single-8",
@@ -63,7 +77,9 @@
       "category": "single",
       "enabled": false,
       "review": "pending",
-      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources."
+      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources.",
+      "url": "http://home.jundie.top:81/top98.json",
+      "origin": "original"
     },
     {
       "id": "single-9",
@@ -71,7 +87,9 @@
       "category": "single",
       "enabled": false,
       "review": "pending",
-      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources."
+      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources.",
+      "url": "https://cdn.gitmirror.com/bb/xduo/libs/master/index.json",
+      "origin": "original"
     },
     {
       "id": "single-10",
@@ -79,7 +97,9 @@
       "category": "single",
       "enabled": false,
       "review": "pending",
-      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources."
+      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources.",
+      "url": "https://raw.githubusercontent.com/yoursmile66/TVBox/main/XC.json",
+      "origin": "original"
     },
     {
       "id": "single-11",
@@ -87,7 +107,9 @@
       "category": "single",
       "enabled": false,
       "review": "pending",
-      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources."
+      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources.",
+      "url": "https://tv.菜妮丝.top",
+      "origin": "original"
     },
     {
       "id": "single-12",
@@ -95,7 +117,9 @@
       "category": "single",
       "enabled": false,
       "review": "pending",
-      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources."
+      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources.",
+      "url": "https://api.hgyx.vip/hgyx.json",
+      "origin": "original"
     },
     {
       "id": "single-13",
@@ -103,7 +127,9 @@
       "category": "single",
       "enabled": false,
       "review": "pending",
-      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources."
+      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources.",
+      "url": "https://dxawi.github.io/0/0.json",
+      "origin": "original"
     },
     {
       "id": "single-14",
@@ -111,7 +137,9 @@
       "category": "single",
       "enabled": false,
       "review": "pending",
-      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources."
+      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources.",
+      "url": "http://xhztv.top/xhz",
+      "origin": "original"
     },
     {
       "id": "single-15",
@@ -119,7 +147,9 @@
       "category": "single",
       "enabled": false,
       "review": "pending",
-      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources."
+      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources.",
+      "url": "http://xhztv.top/4k.json",
+      "origin": "original"
     },
     {
       "id": "single-16",
@@ -127,7 +157,9 @@
       "category": "single",
       "enabled": false,
       "review": "pending",
-      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources."
+      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources.",
+      "url": "https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQTVBox.json",
+      "origin": "original"
     },
     {
       "id": "single-17",
@@ -135,7 +167,9 @@
       "category": "single",
       "enabled": false,
       "review": "pending",
-      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources."
+      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources.",
+      "url": "https://raw.githubusercontent.com/guot55/YGBH/main/vip2.json",
+      "origin": "original"
     },
     {
       "id": "single-18",
@@ -143,7 +177,9 @@
       "category": "single",
       "enabled": false,
       "review": "pending",
-      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources."
+      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources.",
+      "url": "https://www.252035.xyz/z/FongMi.json",
+      "origin": "original"
     },
     {
       "id": "single-19",
@@ -151,7 +187,9 @@
       "category": "single",
       "enabled": false,
       "review": "pending",
-      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources."
+      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources.",
+      "url": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/js.json",
+      "origin": "original"
     },
     {
       "id": "single-20",
@@ -159,7 +197,9 @@
       "category": "single",
       "enabled": false,
       "review": "pending",
-      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources."
+      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources.",
+      "url": "https://raw.githubusercontent.com/maoystv/6/main/000.json",
+      "origin": "original"
     },
     {
       "id": "single-21",
@@ -167,7 +207,9 @@
       "category": "single",
       "enabled": false,
       "review": "pending",
-      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources."
+      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources.",
+      "url": "http://box.ufuzi.com/tv/qq/短剧频道/api.json",
+      "origin": "original"
     },
     {
       "id": "single-22",
@@ -175,7 +217,9 @@
       "category": "single",
       "enabled": false,
       "review": "pending",
-      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources."
+      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources.",
+      "url": "https://raw.githubusercontent.com/chitue/dongliTV/main/api.json",
+      "origin": "original"
     },
     {
       "id": "single-23",
@@ -183,7 +227,9 @@
       "category": "single",
       "enabled": false,
       "review": "pending",
-      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources."
+      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources.",
+      "url": "https://9763.kstore.vip/aowu.json",
+      "origin": "original"
     },
     {
       "id": "single-24",
@@ -191,7 +237,9 @@
       "category": "single",
       "enabled": false,
       "review": "pending",
-      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources."
+      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources.",
+      "url": "https://android.lushunming.qzz.io/json/index.json",
+      "origin": "original"
     },
     {
       "id": "single-25",
@@ -199,7 +247,9 @@
       "category": "single",
       "enabled": false,
       "review": "pending",
-      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources."
+      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources.",
+      "url": "https://pastebin.com/raw/gtbKvnE1",
+      "origin": "original"
     },
     {
       "id": "single-26",
@@ -207,7 +257,9 @@
       "category": "single",
       "enabled": false,
       "review": "pending",
-      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources."
+      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources.",
+      "url": "https://xkykmovie.com/api/tvbox/config",
+      "origin": "original"
     },
     {
       "id": "multi-1",
@@ -215,7 +267,9 @@
       "category": "multi",
       "enabled": false,
       "review": "pending",
-      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources."
+      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources.",
+      "url": "https://www.iyouhun.com/tv/dc",
+      "origin": "original"
     },
     {
       "id": "multi-2",
@@ -223,7 +277,9 @@
       "category": "multi",
       "enabled": false,
       "review": "pending",
-      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources."
+      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources.",
+      "url": "https://www.iyouhun.com/tv/yh",
+      "origin": "original"
     },
     {
       "id": "multi-3",
@@ -231,7 +287,9 @@
       "category": "multi",
       "enabled": false,
       "review": "pending",
-      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources."
+      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources.",
+      "url": "https://9877.kstore.space/AnotherDS/api.json",
+      "origin": "original"
     },
     {
       "id": "multi-4",
@@ -239,7 +297,9 @@
       "category": "multi",
       "enabled": false,
       "review": "pending",
-      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources."
+      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources.",
+      "url": "http://xhztv.top/dc/",
+      "origin": "original"
     },
     {
       "id": "multi-5",
@@ -247,7 +307,9 @@
       "category": "multi",
       "enabled": false,
       "review": "pending",
-      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources."
+      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources.",
+      "url": "http://xhztv.top/DC.txt",
+      "origin": "original"
     },
     {
       "id": "multi-6",
@@ -255,7 +317,9 @@
       "category": "multi",
       "enabled": false,
       "review": "pending",
-      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources."
+      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources.",
+      "url": "http://xmbjm.fh4u.org/dc.txt",
+      "origin": "original"
     },
     {
       "id": "online-1",
@@ -263,7 +327,9 @@
       "category": "online",
       "enabled": false,
       "review": "pending",
-      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources."
+      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources.",
+      "url": "https://www.iyouhun.com/tv/zb",
+      "origin": "original"
     },
     {
       "id": "online-2",
@@ -271,7 +337,9 @@
       "category": "online",
       "enabled": false,
       "review": "pending",
-      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources."
+      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources.",
+      "url": "https://live.zbds.top/tv/iptv4.txt",
+      "origin": "original"
     },
     {
       "id": "online-3",
@@ -279,7 +347,9 @@
       "category": "online",
       "enabled": false,
       "review": "pending",
-      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources."
+      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources.",
+      "url": "https://develop202.github.io/migu_video/interface.txt",
+      "origin": "original"
     },
     {
       "id": "online-4",
@@ -287,7 +357,9 @@
       "category": "online",
       "enabled": false,
       "review": "pending",
-      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources."
+      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources.",
+      "url": "https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/result.m3u",
+      "origin": "original"
     },
     {
       "id": "online-5",
@@ -295,7 +367,9 @@
       "category": "online",
       "enabled": false,
       "review": "pending",
-      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources."
+      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources.",
+      "url": "https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/ipv4/result.m3u",
+      "origin": "original"
     },
     {
       "id": "online-6",
@@ -303,7 +377,9 @@
       "category": "online",
       "enabled": false,
       "review": "pending",
-      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources."
+      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources.",
+      "url": "https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/ipv6/result.m3u",
+      "origin": "original"
     },
     {
       "id": "online-7",
@@ -311,7 +387,9 @@
       "category": "online",
       "enabled": false,
       "review": "pending",
-      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources."
+      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources.",
+      "url": "https://raw.githubusercontent.com/suxuang/myIPTV/refs/heads/main/ipv4.m3u",
+      "origin": "original"
     },
     {
       "id": "online-8",
@@ -319,15 +397,9 @@
       "category": "online",
       "enabled": false,
       "review": "pending",
-      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources."
-    },
-    {
-      "id": "ipv4-1",
-      "name": "直播电视TXT",
-      "category": "ipv4",
-      "enabled": false,
-      "review": "pending",
-      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources."
+      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources.",
+      "url": "https://raw.githubusercontent.com/suxuang/myIPTV/refs/heads/main/ipv6.m3u",
+      "origin": "original"
     },
     {
       "id": "ipv4-2",
@@ -335,7 +407,9 @@
       "category": "ipv4",
       "enabled": false,
       "review": "pending",
-      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources."
+      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources.",
+      "url": "https://live.zbds.top/tv/iptv4.m3u",
+      "origin": "original"
     },
     {
       "id": "ipv4-3",
@@ -343,7 +417,9 @@
       "category": "ipv4",
       "enabled": false,
       "review": "pending",
-      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources."
+      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources.",
+      "url": "https://raw.githubusercontent.com/BurningC4/Chinese-IPTV/master/TV-IPV4.m3u",
+      "origin": "original"
     },
     {
       "id": "ipv4-4",
@@ -351,7 +427,9 @@
       "category": "ipv4",
       "enabled": false,
       "review": "pending",
-      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources."
+      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources.",
+      "url": "https://raw.githubusercontent.com/vamoschuck/TV/main/M3U",
+      "origin": "original"
     },
     {
       "id": "ipv6-1",
@@ -359,7 +437,9 @@
       "category": "ipv6",
       "enabled": false,
       "review": "pending",
-      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources."
+      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources.",
+      "url": "https://live.zbds.top/tv/iptv6.txt",
+      "origin": "original"
     },
     {
       "id": "ipv6-2",
@@ -367,7 +447,9 @@
       "category": "ipv6",
       "enabled": false,
       "review": "pending",
-      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources."
+      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources.",
+      "url": "https://live.zbds.top/tv/iptv6.m3u",
+      "origin": "original"
     },
     {
       "id": "ipv6-3",
@@ -375,7 +457,9 @@
       "category": "ipv6",
       "enabled": false,
       "review": "pending",
-      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources."
+      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources.",
+      "url": "https://raw.githubusercontent.com/fanmingming/live/main/tv/m3u/ipv6.m3u",
+      "origin": "original"
     },
     {
       "id": "ipv6-4",
@@ -383,7 +467,9 @@
       "category": "ipv6",
       "enabled": false,
       "review": "pending",
-      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources."
+      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources.",
+      "url": "https://live.fanmingming.cn/tv/m3u/ipv6.m3u",
+      "origin": "original"
     },
     {
       "id": "ipv6-5",
@@ -391,7 +477,9 @@
       "category": "ipv6",
       "enabled": false,
       "review": "pending",
-      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources."
+      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources.",
+      "url": "https://raw.githubusercontent.com/YueChan/Live/main/IPTV.m3u",
+      "origin": "original"
     },
     {
       "id": "mixed-1",
@@ -399,7 +487,9 @@
       "category": "mixed",
       "enabled": false,
       "review": "pending",
-      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources."
+      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources.",
+      "url": "https://raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u",
+      "origin": "original"
     },
     {
       "id": "mixed-2",
@@ -407,7 +497,9 @@
       "category": "mixed",
       "enabled": false,
       "review": "pending",
-      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources."
+      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources.",
+      "url": "https://raw.githubusercontent.com/BigBigGrandG/IPTV-URL/release/Gather.m3u",
+      "origin": "original"
     },
     {
       "id": "mixed-3",
@@ -415,7 +507,9 @@
       "category": "mixed",
       "enabled": false,
       "review": "pending",
-      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources."
+      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources.",
+      "url": "https://raw.githubusercontent.com/YanG-1989/m3u/main/Gather.m3u",
+      "origin": "original"
     },
     {
       "id": "overseas-1",
@@ -423,7 +517,9 @@
       "category": "overseas",
       "enabled": false,
       "review": "pending",
-      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources."
+      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources.",
+      "url": "https://php.946985.filegear-sg.me/jackTV.m3u",
+      "origin": "original"
     },
     {
       "id": "overseas-2",
@@ -431,7 +527,9 @@
       "category": "overseas",
       "enabled": false,
       "review": "pending",
-      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources."
+      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources.",
+      "url": "https://iptv-org.github.io/iptv/index.m3u",
+      "origin": "original"
     },
     {
       "id": "overseas-3",
@@ -439,7 +537,9 @@
       "category": "overseas",
       "enabled": false,
       "review": "pending",
-      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources."
+      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources.",
+      "url": "https://epg.pw/test_channels.m3u",
+      "origin": "original"
     },
     {
       "id": "overseas-4",
@@ -447,7 +547,9 @@
       "category": "overseas",
       "enabled": false,
       "review": "pending",
-      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources."
+      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources.",
+      "url": "https://epg.pw/test_channels_hong_kong.m3u",
+      "origin": "original"
     },
     {
       "id": "overseas-5",
@@ -455,7 +557,9 @@
       "category": "overseas",
       "enabled": false,
       "review": "pending",
-      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources."
+      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources.",
+      "url": "https://epg.pw/test_channels_macau.m3u",
+      "origin": "original"
     },
     {
       "id": "overseas-6",
@@ -463,7 +567,9 @@
       "category": "overseas",
       "enabled": false,
       "review": "pending",
-      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources."
+      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources.",
+      "url": "https://epg.pw/test_channels_taiwan.m3u",
+      "origin": "original"
     },
     {
       "id": "overseas-7",
@@ -471,7 +577,9 @@
       "category": "overseas",
       "enabled": false,
       "review": "pending",
-      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources."
+      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources.",
+      "url": "https://iptv-org.github.io/iptv/countries/tw.m3u",
+      "origin": "original"
     },
     {
       "id": "overseas-8",
@@ -479,7 +587,9 @@
       "category": "overseas",
       "enabled": false,
       "review": "pending",
-      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources."
+      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources.",
+      "url": "https://epg.pw/test_channels_singapore.m3u",
+      "origin": "original"
     },
     {
       "id": "overseas-9",
@@ -487,7 +597,9 @@
       "category": "overseas",
       "enabled": false,
       "review": "pending",
-      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources."
+      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources.",
+      "url": "https://epg.pw/test_channels_malaysia.m3u",
+      "origin": "original"
     },
     {
       "id": "overseas-10",
@@ -495,15 +607,427 @@
       "category": "overseas",
       "enabled": false,
       "review": "pending",
-      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources."
+      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources.",
+      "url": "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlist.m3u8",
+      "origin": "original"
     },
     {
-      "id": "overseas-11",
-      "name": "iptv-org全球（重复）",
-      "category": "overseas",
+      "id": "dayu-1",
+      "name": "裤佬线路",
+      "url": "https://raw.githubusercontent.com/Jsnzkpg/Jsnzkpg/Jsnzkpg/Jsnzkpg",
+      "category": "single",
+      "origin": "dayu user supplied snapshot 2026-11-30",
       "enabled": false,
       "review": "pending",
-      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources."
+      "reason": "Unverified rights and compatibility; not included in published subscriptions."
+    },
+    {
+      "id": "dayu-2",
+      "name": "幸福年年",
+      "url": "http://150.158.52.248/tgyg/bbm.json",
+      "category": "single",
+      "origin": "dayu user supplied snapshot 2026-11-30",
+      "enabled": false,
+      "review": "pending",
+      "reason": "Unverified rights and compatibility; not included in published subscriptions."
+    },
+    {
+      "id": "dayu-3",
+      "name": "宝盒",
+      "url": "http://宝盒接口.top",
+      "category": "single",
+      "origin": "dayu user supplied snapshot 2026-11-30",
+      "enabled": false,
+      "review": "pending",
+      "reason": "Unverified rights and compatibility; not included in published subscriptions."
+    },
+    {
+      "id": "dayu-4",
+      "name": "饭太硬2线",
+      "url": "http://www.饭太硬.cc/tv",
+      "category": "single",
+      "origin": "dayu user supplied snapshot 2026-11-30",
+      "enabled": false,
+      "review": "pending",
+      "reason": "Unverified rights and compatibility; not included in published subscriptions."
+    },
+    {
+      "id": "dayu-5",
+      "name": "饭太硬3线",
+      "url": "http://www.饭太硬.art/tv",
+      "category": "single",
+      "origin": "dayu user supplied snapshot 2026-11-30",
+      "enabled": false,
+      "review": "pending",
+      "reason": "Unverified rights and compatibility; not included in published subscriptions."
+    },
+    {
+      "id": "dayu-6",
+      "name": "饭太硬5线",
+      "url": "http://fty.888484.xyz/tv",
+      "category": "single",
+      "origin": "dayu user supplied snapshot 2026-11-30",
+      "enabled": false,
+      "review": "pending",
+      "reason": "Unverified rights and compatibility; not included in published subscriptions."
+    },
+    {
+      "id": "dayu-7",
+      "name": "饭太硬6线",
+      "url": "http://fty.333232.xyz/tv",
+      "category": "single",
+      "origin": "dayu user supplied snapshot 2026-11-30",
+      "enabled": false,
+      "review": "pending",
+      "reason": "Unverified rights and compatibility; not included in published subscriptions."
+    },
+    {
+      "id": "dayu-8",
+      "name": "嗷呜",
+      "url": "http://www.英格里希嗷呜.top/tv",
+      "category": "single",
+      "origin": "dayu user supplied snapshot 2026-11-30",
+      "enabled": false,
+      "review": "pending",
+      "reason": "Unverified rights and compatibility; not included in published subscriptions."
+    },
+    {
+      "id": "dayu-9",
+      "name": "王二小",
+      "url": "https://9280.kstore.vip/aiwex.json",
+      "category": "single",
+      "origin": "dayu user supplied snapshot 2026-11-30",
+      "enabled": false,
+      "review": "pending",
+      "reason": "Unverified rights and compatibility; not included in published subscriptions."
+    },
+    {
+      "id": "dayu-10",
+      "name": "王二小2线",
+      "url": "https://9280.kstore.space/aiwex.json",
+      "category": "single",
+      "origin": "dayu user supplied snapshot 2026-11-30",
+      "enabled": false,
+      "review": "pending",
+      "reason": "Unverified rights and compatibility; not included in published subscriptions."
+    },
+    {
+      "id": "dayu-11",
+      "name": "摸鱼6线",
+      "url": "http://fish.y456y.com",
+      "category": "single",
+      "origin": "dayu user supplied snapshot 2026-11-30",
+      "enabled": false,
+      "review": "pending",
+      "reason": "Unverified rights and compatibility; not included in published subscriptions."
+    },
+    {
+      "id": "dayu-12",
+      "name": "老张",
+      "url": "https://zhangqun1818.serv00.net/zq/api.json",
+      "category": "single",
+      "origin": "dayu user supplied snapshot 2026-11-30",
+      "enabled": false,
+      "review": "pending",
+      "reason": "Unverified rights and compatibility; not included in published subscriptions."
+    },
+    {
+      "id": "dayu-13",
+      "name": "挺好",
+      "url": "https://ztha.top/TVBox/thdjk.json",
+      "category": "single",
+      "origin": "dayu user supplied snapshot 2026-11-30",
+      "enabled": false,
+      "review": "pending",
+      "reason": "Unverified rights and compatibility; not included in published subscriptions."
+    },
+    {
+      "id": "dayu-14",
+      "name": "小马",
+      "url": "https://szyyds.cn/tv/x.json",
+      "category": "single",
+      "origin": "dayu user supplied snapshot 2026-11-30",
+      "enabled": false,
+      "review": "pending",
+      "reason": "Unverified rights and compatibility; not included in published subscriptions."
+    },
+    {
+      "id": "dayu-15",
+      "name": "周J",
+      "url": "https://gh-proxy.com/raw.githubusercontent.com/zhoujck/config/main/box",
+      "category": "single",
+      "origin": "dayu user supplied snapshot 2026-11-30",
+      "enabled": false,
+      "review": "pending",
+      "reason": "Unverified rights and compatibility; not included in published subscriptions."
+    },
+    {
+      "id": "dayu-16",
+      "name": "小米",
+      "url": "https://gh-proxy.org/raw.githubusercontent.com/ggrrttyyiii/CatVodSpider/refs/heads/main/json/demo.json",
+      "category": "single",
+      "origin": "dayu user supplied snapshot 2026-11-30",
+      "enabled": false,
+      "review": "pending",
+      "reason": "Unverified rights and compatibility; not included in published subscriptions."
+    },
+    {
+      "id": "dayu-17",
+      "name": "心魔",
+      "url": "https://gh-proxy.com/raw.githubusercontent.com/yw88075/tvbox/main/yw.json",
+      "category": "single",
+      "origin": "dayu user supplied snapshot 2026-11-30",
+      "enabled": false,
+      "review": "pending",
+      "reason": "Unverified rights and compatibility; not included in published subscriptions."
+    },
+    {
+      "id": "dayu-18",
+      "name": "clun",
+      "url": "https://clun.top/box.json",
+      "category": "single",
+      "origin": "dayu user supplied snapshot 2026-11-30",
+      "enabled": false,
+      "review": "pending",
+      "reason": "Unverified rights and compatibility; not included in published subscriptions."
+    },
+    {
+      "id": "dayu-19",
+      "name": "夏夏影视",
+      "url": "https://11405.kstore.space/xiaye/qk4k.json",
+      "category": "single",
+      "origin": "dayu user supplied snapshot 2026-11-30",
+      "enabled": false,
+      "review": "pending",
+      "reason": "Unverified rights and compatibility; not included in published subscriptions."
+    },
+    {
+      "id": "dayu-20",
+      "name": "凯弟3线",
+      "url": "https://jihulab.com/jyqhkd/kd/-/raw/main/kai.json",
+      "category": "single",
+      "origin": "dayu user supplied snapshot 2026-11-30",
+      "enabled": false,
+      "review": "pending",
+      "reason": "Unverified rights and compatibility; not included in published subscriptions."
+    },
+    {
+      "id": "dayu-21",
+      "name": "东篱",
+      "url": "https://chigua.eu.org",
+      "category": "single",
+      "origin": "dayu user supplied snapshot 2026-11-30",
+      "enabled": false,
+      "review": "pending",
+      "reason": "Unverified rights and compatibility; not included in published subscriptions."
+    },
+    {
+      "id": "dayu-22",
+      "name": "真六",
+      "url": "https://cccimg.com/down.php/7d1f30263b3f2bf3deda2d7faeef4844.zhen6",
+      "category": "single",
+      "origin": "dayu user supplied snapshot 2026-11-30",
+      "enabled": false,
+      "review": "pending",
+      "reason": "Unverified rights and compatibility; not included in published subscriptions."
+    },
+    {
+      "id": "dayu-23",
+      "name": "天神",
+      "url": "https://gh-proxy.com/raw.githubusercontent.com/IY-CPU/IY/main/天神IY.png",
+      "category": "single",
+      "origin": "dayu user supplied snapshot 2026-11-30",
+      "enabled": false,
+      "review": "pending",
+      "reason": "Unverified rights and compatibility; not included in published subscriptions."
+    },
+    {
+      "id": "dayu-24",
+      "name": "健康家用",
+      "url": "https://gitlab.com/noimank/tvbox/-/raw/main/tvbox1.json",
+      "category": "single",
+      "origin": "dayu user supplied snapshot 2026-11-30",
+      "enabled": false,
+      "review": "pending",
+      "reason": "Unverified rights and compatibility; not included in published subscriptions."
+    },
+    {
+      "id": "dayu-25",
+      "name": "FongMI线路",
+      "url": "https://gh-proxy.com/raw.githubusercontent.com//gaotianliuyun/gao/master/0827.json",
+      "category": "single",
+      "origin": "dayu user supplied snapshot 2026-11-30",
+      "enabled": false,
+      "review": "pending",
+      "reason": "Unverified rights and compatibility; not included in published subscriptions."
+    },
+    {
+      "id": "dayu-26",
+      "name": "高天流云_XYQ",
+      "url": "https://gh-proxy.com/raw.githubusercontent.com/gaotianliuyun/gao/master/XYQ.json",
+      "category": "single",
+      "origin": "dayu user supplied snapshot 2026-11-30",
+      "enabled": false,
+      "review": "pending",
+      "reason": "Unverified rights and compatibility; not included in published subscriptions."
+    },
+    {
+      "id": "dayu-27",
+      "name": "凯弟1线",
+      "url": "https://jihulab.com/jyqhkd1/kai/-/raw/main/机缘巧盒凯弟.json",
+      "category": "single",
+      "origin": "dayu user supplied snapshot 2026-11-30",
+      "enabled": false,
+      "review": "pending",
+      "reason": "Unverified rights and compatibility; not included in published subscriptions."
+    },
+    {
+      "id": "dayu-28",
+      "name": "香雅情",
+      "url": "https://play.iptv365.org/香雅情/api.json",
+      "category": "single",
+      "origin": "dayu user supplied snapshot 2026-11-30",
+      "enabled": false,
+      "review": "pending",
+      "reason": "Unverified rights and compatibility; not included in published subscriptions."
+    },
+    {
+      "id": "dayu-29",
+      "name": "摸鱼5线",
+      "url": "http://www.y456y.com",
+      "category": "single",
+      "origin": "dayu user supplied snapshot 2026-11-30",
+      "enabled": false,
+      "review": "pending",
+      "reason": "Unverified rights and compatibility; not included in published subscriptions."
+    },
+    {
+      "id": "dayu-30",
+      "name": "嗷呜3线",
+      "url": "http://itv666.cc/aowu/config.webp",
+      "category": "single",
+      "origin": "dayu user supplied snapshot 2026-11-30",
+      "enabled": false,
+      "review": "pending",
+      "reason": "Unverified rights and compatibility; not included in published subscriptions."
+    },
+    {
+      "id": "dayu-31",
+      "name": "潇洒",
+      "url": "https://9877.kstore.space/sun.json",
+      "category": "single",
+      "origin": "dayu user supplied snapshot 2026-11-30",
+      "enabled": false,
+      "review": "pending",
+      "reason": "Unverified rights and compatibility; not included in published subscriptions."
+    },
+    {
+      "id": "dayu-32",
+      "name": "X4少儿频道",
+      "url": "https://0.wudaozhe.net/5/tv少儿.json",
+      "category": "single",
+      "origin": "dayu user supplied snapshot 2026-11-30",
+      "enabled": false,
+      "review": "pending",
+      "reason": "Unverified rights and compatibility; not included in published subscriptions."
     }
-  ]
+  ],
+  "import_summary": {
+    "original_rows": 63,
+    "dayu_rows": 48,
+    "added": 32,
+    "skipped": [
+      {
+        "name": "直播电视TXT",
+        "existing": "直播电视IPV4",
+        "origin": "original"
+      },
+      {
+        "name": "iptv-org全球（重复）",
+        "existing": "iptv-org全球",
+        "origin": "original"
+      },
+      {
+        "name": "饭太硬",
+        "existing": "饭太硬",
+        "origin": "dayu"
+      },
+      {
+        "name": "摸鱼",
+        "existing": "摸鱼儿",
+        "origin": "dayu"
+      },
+      {
+        "name": "摸鱼3线",
+        "existing": "摸鱼儿",
+        "origin": "dayu"
+      },
+      {
+        "name": "南风",
+        "existing": "南风",
+        "origin": "dayu"
+      },
+      {
+        "name": "南风2线",
+        "existing": "南风",
+        "origin": "dayu"
+      },
+      {
+        "name": "菜妮丝",
+        "existing": "菜妮丝",
+        "origin": "dayu"
+      },
+      {
+        "name": "俊宇",
+        "existing": "俊佬",
+        "origin": "dayu"
+      },
+      {
+        "name": "聚玩",
+        "existing": "小盒子单仓",
+        "origin": "dayu"
+      },
+      {
+        "name": "哈吉米",
+        "existing": "哈基米",
+        "origin": "dayu"
+      },
+      {
+        "name": "动漫",
+        "existing": "动漫城",
+        "origin": "dayu"
+      },
+      {
+        "name": "星微Vip",
+        "origin": "dayu",
+        "reason": "test-only or do-not-distribute label"
+      },
+      {
+        "name": "高天流云js",
+        "existing": "高天流云",
+        "origin": "dayu"
+      },
+      {
+        "name": "肥猫",
+        "existing": "肥猫",
+        "origin": "dayu"
+      },
+      {
+        "name": "小虎斑",
+        "origin": "dayu",
+        "reason": "test-only or do-not-distribute label"
+      },
+      {
+        "name": "王二小3线",
+        "existing": "王二小放牛娃",
+        "origin": "dayu"
+      },
+      {
+        "name": "嗷呜2线",
+        "existing": "嗷呜",
+        "origin": "dayu"
+      }
+    ],
+    "notes": "URLs are candidate metadata only. No fetching or playback activation. Known proxy aliases collapsed. Distinct URLs may be alternate endpoints; content equivalence not tested."
+  }
 }
