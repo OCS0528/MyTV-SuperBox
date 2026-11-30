@@ -1,5 +1,5 @@
 import unittest
-from scripts.update import parse_m3u, classify, playlist
+from scripts.update import parse_m3u, classify, playlist, vod_catalog
 from scripts.health import probe
 
 class PlaylistTest(unittest.TestCase):
@@ -12,6 +12,13 @@ class PlaylistTest(unittest.TestCase):
         self.assertEqual(dict((url, info) for info, url in parse_m3u(playlist(rows))), rows)
     def test_unapproved_host(self):
         self.assertEqual(probe("https://example.org/live", set())["status"], "not_checked")
+    def test_vod_catalog(self):
+        rows = {"https://example.org/movie.mp4": '#EXTINF:-1 group-title="Movies, Classic" tvg-logo="https://example.org/poster.png",A Movie, Part 1'}
+        result = vod_catalog(rows, [])
+        self.assertEqual(result["count"], 1)
+        self.assertEqual(result["items"][0]["title"], "A Movie, Part 1")
+        self.assertEqual(result["items"][0]["category"], "Movies, Classic")
+        self.assertEqual(result["items"][0]["poster"], "https://example.org/poster.png")
     def test_invalid(self):
         with self.assertRaises(ValueError):
             list(parse_m3u("<html>"))
