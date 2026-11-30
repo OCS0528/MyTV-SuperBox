@@ -69,8 +69,29 @@ def classify(rows):
 def playlist(rows):
     return "#EXTM3U\n"+"\n".join(info+"\n"+url for url,info in rows.items())+"\n"
 
+def update_vod(sources):
+    rows, report = {}, []
+    for source in sources:
+        if not source.get("enabled") or not source.get("permission") or source.get("format") != "vod":
+            continue
+        try:
+            body, elapsed = fetch(source["url"])
+            entries = list(parse_m3u(body))
+            if not entries:
+                raise ValueError("Empty VOD playlist")
+            for info, url in entries:
+                rows.setdefault(url, info)
+            report.append({"name":source["name"],"status":"playlist_received","count":len(entries),"seconds":elapsed,"credits":source["permission"]})
+        except Exception as error:
+            report.append({"name":source["name"],"status":"failed","error":type(error).__name__})
+    published = bool(rows) and all(r["status"]=="playlist_received" for r in report)
+    if published:
+        write("vod.m3u", playlist(rows))
+    return {"published":published,"count":len(rows),"sources":report}
+
 def main():
     config = json.loads((ROOT / "config/sources.json").read_text(encoding="utf-8"))
+    vod = update_vod(config["sources"])
     rows = {}
     report = []
     write("multi.json", render(config["sources"])+"\n")
@@ -107,7 +128,7 @@ def main():
         write("categories.json", json.dumps(categories, indent=2)+"\n")
         write("live.m3u", "#EXTM3U\n"+"\n".join(info+"\n"+url for url,info in rows.items())+"\n")
         write("live.txt", "\n".join(info.rsplit(",",1)[-1].replace(",", " ") + "," + url for url,info in rows.items())+"\n")
-    write("status.json", json.dumps({"updated_utc":datetime.datetime.now(datetime.timezone.utc).isoformat(),"published":published,"unique_urls":len(rows),"sources":report,"categories":categories,"health":health,"verified_count":len(reachable),"pending":config.get("pending",[]),"note":"Manifest checks are not playback tests. Only approved hosts are probed."},ensure_ascii=False,indent=2)+"\n")
+    write("status.json", json.dumps({"updated_utc":datetime.datetime.now(datetime.timezone.utc).isoformat(),"published":published,"unique_urls":len(rows),"sources":report,"categories":categories,"health":health,"verified_count":len(reachable),"vod":vod,"pending":config.get("pending",[]),"note":"Manifest checks are not playback tests. Only approved hosts are probed."},ensure_ascii=False,indent=2)+"\n")
 
 if __name__ == "__main__":
     main()
