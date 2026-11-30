@@ -90,8 +90,14 @@ def main():
     # Do not overwrite prior good output on partial or complete failures.
     published = bool(rows) and all(r["status"]=="playlist_received" for r in report)
     health = []
+    reachable = {}
     for url, info in list(rows.items())[:20]:
-        health.append({"name":info.rsplit(",",1)[-1], **probe(url, {"voa-ingest.akamaized.net"})})
+        result = probe(url, {"voa-ingest.akamaized.net"})
+        health.append({"name":info.rsplit(",",1)[-1], **result})
+        if result["status"] == "manifest_reachable":
+            reachable[url] = info
+    if published:
+        write("verified.m3u", playlist(reachable))
     write("health.json", json.dumps(health, ensure_ascii=False, indent=2)+"\n")
     categories = {}
     if published:
@@ -101,7 +107,7 @@ def main():
         write("categories.json", json.dumps(categories, indent=2)+"\n")
         write("live.m3u", "#EXTM3U\n"+"\n".join(info+"\n"+url for url,info in rows.items())+"\n")
         write("live.txt", "\n".join(info.rsplit(",",1)[-1].replace(",", " ") + "," + url for url,info in rows.items())+"\n")
-    write("status.json", json.dumps({"updated_utc":datetime.datetime.now(datetime.timezone.utc).isoformat(),"published":published,"unique_urls":len(rows),"sources":report,"categories":categories,"health":health,"pending":config.get("pending",[]),"note":"Manifest checks are not playback tests. Only approved hosts are probed."},ensure_ascii=False,indent=2)+"\n")
+    write("status.json", json.dumps({"updated_utc":datetime.datetime.now(datetime.timezone.utc).isoformat(),"published":published,"unique_urls":len(rows),"sources":report,"categories":categories,"health":health,"verified_count":len(reachable),"pending":config.get("pending",[]),"note":"Manifest checks are not playback tests. Only approved hosts are probed."},ensure_ascii=False,indent=2)+"\n")
 
 if __name__ == "__main__":
     main()
