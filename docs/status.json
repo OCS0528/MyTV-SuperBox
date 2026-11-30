@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-11-30T17:28:16.915148+00:00",
+  "updated_utc": "2026-11-30T17:35:04.603828+00:00",
   "published": true,
   "unique_urls": 2,
   "sources": [
@@ -7,7 +7,7 @@
       "name": "Biskyt — documented legal live TV",
       "status": "playlist_received",
       "count": 2,
-      "seconds": 0.01
+      "seconds": 0.09
     }
   ],
   "categories": {
@@ -18,12 +18,12 @@
     {
       "name": "VOA Chinese TV",
       "status": "manifest_reachable",
-      "seconds": 0.228
+      "seconds": 0.447
     },
     {
       "name": "VOA Persian TV",
       "status": "manifest_reachable",
-      "seconds": 0.17
+      "seconds": 0.092
     }
   ],
   "verified_count": 2,
@@ -35,7 +35,7 @@
         "name": "Biskyt — public domain and open licensed VOD",
         "status": "playlist_received",
         "count": 918,
-        "seconds": 0.16,
+        "seconds": 0.19,
         "credits": "Upstream legal basis and attribution: https://biskyt.github.io/legalFreeIPTVplaylist/credits.html; retain original metadata and credit links; review underlying rights by title."
       }
     ]
