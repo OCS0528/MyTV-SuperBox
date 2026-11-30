@@ -1,0 +1,509 @@
+{
+  "count": 63,
+  "records": [
+    {
+      "id": "single-1",
+      "name": "饭太硬",
+      "category": "single",
+      "enabled": false,
+      "review": "pending",
+      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources."
+    },
+    {
+      "id": "single-2",
+      "name": "肥猫",
+      "category": "single",
+      "enabled": false,
+      "review": "pending",
+      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources."
+    },
+    {
+      "id": "single-3",
+      "name": "摸鱼儿",
+      "category": "single",
+      "enabled": false,
+      "review": "pending",
+      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources."
+    },
+    {
+      "id": "single-4",
+      "name": "王二小放牛娃",
+      "category": "single",
+      "enabled": false,
+      "review": "pending",
+      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources."
+    },
+    {
+      "id": "single-5",
+      "name": "王小二放牛娃新接口",
+      "category": "single",
+      "enabled": false,
+      "review": "pending",
+      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources."
+    },
+    {
+      "id": "single-6",
+      "name": "哈基米",
+      "category": "single",
+      "enabled": false,
+      "review": "pending",
+      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources."
+    },
+    {
+      "id": "single-7",
+      "name": "动漫城",
+      "category": "single",
+      "enabled": false,
+      "review": "pending",
+      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources."
+    },
+    {
+      "id": "single-8",
+      "name": "俊佬",
+      "category": "single",
+      "enabled": false,
+      "review": "pending",
+      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources."
+    },
+    {
+      "id": "single-9",
+      "name": "道长",
+      "category": "single",
+      "enabled": false,
+      "review": "pending",
+      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources."
+    },
+    {
+      "id": "single-10",
+      "name": "南风",
+      "category": "single",
+      "enabled": false,
+      "review": "pending",
+      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources."
+    },
+    {
+      "id": "single-11",
+      "name": "菜妮丝",
+      "category": "single",
+      "enabled": false,
+      "review": "pending",
+      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources."
+    },
+    {
+      "id": "single-12",
+      "name": "HG",
+      "category": "single",
+      "enabled": false,
+      "review": "pending",
+      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources."
+    },
+    {
+      "id": "single-13",
+      "name": "dxawi",
+      "category": "single",
+      "enabled": false,
+      "review": "pending",
+      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources."
+    },
+    {
+      "id": "single-14",
+      "name": "小盒子单仓",
+      "category": "single",
+      "enabled": false,
+      "review": "pending",
+      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources."
+    },
+    {
+      "id": "single-15",
+      "name": "小盒子4K",
+      "category": "single",
+      "enabled": false,
+      "review": "pending",
+      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources."
+    },
+    {
+      "id": "single-16",
+      "name": "香雅情",
+      "category": "single",
+      "enabled": false,
+      "review": "pending",
+      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources."
+    },
+    {
+      "id": "single-17",
+      "name": "宝盒VIP",
+      "category": "single",
+      "enabled": false,
+      "review": "pending",
+      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources."
+    },
+    {
+      "id": "single-18",
+      "name": "真心",
+      "category": "single",
+      "enabled": false,
+      "review": "pending",
+      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources."
+    },
+    {
+      "id": "single-19",
+      "name": "高天流云",
+      "category": "single",
+      "enabled": false,
+      "review": "pending",
+      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources."
+    },
+    {
+      "id": "single-20",
+      "name": "分享",
+      "category": "single",
+      "enabled": false,
+      "review": "pending",
+      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources."
+    },
+    {
+      "id": "single-21",
+      "name": "短剧频道",
+      "category": "single",
+      "enabled": false,
+      "review": "pending",
+      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources."
+    },
+    {
+      "id": "single-22",
+      "name": "东篱",
+      "category": "single",
+      "enabled": false,
+      "review": "pending",
+      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources."
+    },
+    {
+      "id": "single-23",
+      "name": "嗷呜",
+      "category": "single",
+      "enabled": false,
+      "review": "pending",
+      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources."
+    },
+    {
+      "id": "single-24",
+      "name": "L佬",
+      "category": "single",
+      "enabled": false,
+      "review": "pending",
+      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources."
+    },
+    {
+      "id": "single-25",
+      "name": "苹果CMS",
+      "category": "single",
+      "enabled": false,
+      "review": "pending",
+      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources."
+    },
+    {
+      "id": "single-26",
+      "name": "星光影库",
+      "category": "single",
+      "enabled": false,
+      "review": "pending",
+      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources."
+    },
+    {
+      "id": "multi-1",
+      "name": "游魂多仓",
+      "category": "multi",
+      "enabled": false,
+      "review": "pending",
+      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources."
+    },
+    {
+      "id": "multi-2",
+      "name": "游魂多仓备份",
+      "category": "multi",
+      "enabled": false,
+      "review": "pending",
+      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources."
+    },
+    {
+      "id": "multi-3",
+      "name": "潇洒",
+      "category": "multi",
+      "enabled": false,
+      "review": "pending",
+      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources."
+    },
+    {
+      "id": "multi-4",
+      "name": "小盒子多仓",
+      "category": "multi",
+      "enabled": false,
+      "review": "pending",
+      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources."
+    },
+    {
+      "id": "multi-5",
+      "name": "小盒子多仓备份",
+      "category": "multi",
+      "enabled": false,
+      "review": "pending",
+      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources."
+    },
+    {
+      "id": "multi-6",
+      "name": "拾光",
+      "category": "multi",
+      "enabled": false,
+      "review": "pending",
+      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources."
+    },
+    {
+      "id": "online-1",
+      "name": "游魂直播",
+      "category": "online",
+      "enabled": false,
+      "review": "pending",
+      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources."
+    },
+    {
+      "id": "online-2",
+      "name": "直播电视IPV4",
+      "category": "online",
+      "enabled": false,
+      "review": "pending",
+      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources."
+    },
+    {
+      "id": "online-3",
+      "name": "咪咕IPTV",
+      "category": "online",
+      "enabled": false,
+      "review": "pending",
+      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources."
+    },
+    {
+      "id": "online-4",
+      "name": "Guovin默认",
+      "category": "online",
+      "enabled": false,
+      "review": "pending",
+      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources."
+    },
+    {
+      "id": "online-5",
+      "name": "Guovin IPv4",
+      "category": "online",
+      "enabled": false,
+      "review": "pending",
+      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources."
+    },
+    {
+      "id": "online-6",
+      "name": "Guovin IPv6",
+      "category": "online",
+      "enabled": false,
+      "review": "pending",
+      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources."
+    },
+    {
+      "id": "online-7",
+      "name": "myIPTV IPv4",
+      "category": "online",
+      "enabled": false,
+      "review": "pending",
+      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources."
+    },
+    {
+      "id": "online-8",
+      "name": "myIPTV IPv6",
+      "category": "online",
+      "enabled": false,
+      "review": "pending",
+      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources."
+    },
+    {
+      "id": "ipv4-1",
+      "name": "直播电视TXT",
+      "category": "ipv4",
+      "enabled": false,
+      "review": "pending",
+      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources."
+    },
+    {
+      "id": "ipv4-2",
+      "name": "直播电视M3U",
+      "category": "ipv4",
+      "enabled": false,
+      "review": "pending",
+      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources."
+    },
+    {
+      "id": "ipv4-3",
+      "name": "BurningC4",
+      "category": "ipv4",
+      "enabled": false,
+      "review": "pending",
+      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources."
+    },
+    {
+      "id": "ipv4-4",
+      "name": "茶客",
+      "category": "ipv4",
+      "enabled": false,
+      "review": "pending",
+      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources."
+    },
+    {
+      "id": "ipv6-1",
+      "name": "直播电视TXT",
+      "category": "ipv6",
+      "enabled": false,
+      "review": "pending",
+      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources."
+    },
+    {
+      "id": "ipv6-2",
+      "name": "直播电视M3U",
+      "category": "ipv6",
+      "enabled": false,
+      "review": "pending",
+      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources."
+    },
+    {
+      "id": "ipv6-3",
+      "name": "范明明",
+      "category": "ipv6",
+      "enabled": false,
+      "review": "pending",
+      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources."
+    },
+    {
+      "id": "ipv6-4",
+      "name": "范明明镜像",
+      "category": "ipv6",
+      "enabled": false,
+      "review": "pending",
+      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources."
+    },
+    {
+      "id": "ipv6-5",
+      "name": "YueChan",
+      "category": "ipv6",
+      "enabled": false,
+      "review": "pending",
+      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources."
+    },
+    {
+      "id": "mixed-1",
+      "name": "Kimentanm",
+      "category": "mixed",
+      "enabled": false,
+      "review": "pending",
+      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources."
+    },
+    {
+      "id": "mixed-2",
+      "name": "BigBigGrandG",
+      "category": "mixed",
+      "enabled": false,
+      "review": "pending",
+      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources."
+    },
+    {
+      "id": "mixed-3",
+      "name": "YanG",
+      "category": "mixed",
+      "enabled": false,
+      "review": "pending",
+      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources."
+    },
+    {
+      "id": "overseas-1",
+      "name": "JackTV",
+      "category": "overseas",
+      "enabled": false,
+      "review": "pending",
+      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources."
+    },
+    {
+      "id": "overseas-2",
+      "name": "iptv-org全球",
+      "category": "overseas",
+      "enabled": false,
+      "review": "pending",
+      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources."
+    },
+    {
+      "id": "overseas-3",
+      "name": "EPG中国大陆",
+      "category": "overseas",
+      "enabled": false,
+      "review": "pending",
+      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources."
+    },
+    {
+      "id": "overseas-4",
+      "name": "EPG香港",
+      "category": "overseas",
+      "enabled": false,
+      "review": "pending",
+      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources."
+    },
+    {
+      "id": "overseas-5",
+      "name": "EPG澳门",
+      "category": "overseas",
+      "enabled": false,
+      "review": "pending",
+      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources."
+    },
+    {
+      "id": "overseas-6",
+      "name": "EPG台湾",
+      "category": "overseas",
+      "enabled": false,
+      "review": "pending",
+      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources."
+    },
+    {
+      "id": "overseas-7",
+      "name": "iptv-org台湾",
+      "category": "overseas",
+      "enabled": false,
+      "review": "pending",
+      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources."
+    },
+    {
+      "id": "overseas-8",
+      "name": "EPG新加坡",
+      "category": "overseas",
+      "enabled": false,
+      "review": "pending",
+      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources."
+    },
+    {
+      "id": "overseas-9",
+      "name": "EPG马来西亚",
+      "category": "overseas",
+      "enabled": false,
+      "review": "pending",
+      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources."
+    },
+    {
+      "id": "overseas-10",
+      "name": "Free-TV",
+      "category": "overseas",
+      "enabled": false,
+      "review": "pending",
+      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources."
+    },
+    {
+      "id": "overseas-11",
+      "name": "iptv-org全球（重复）",
+      "category": "overseas",
+      "enabled": false,
+      "review": "pending",
+      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources."
+    }
+  ]
+}
