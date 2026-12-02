@@ -2,20 +2,31 @@
 const ROOT = 'https://raw.githubusercontent.com/OCS0528/MyTV-SuperBox/main/docs/';
 const UPSTREAM_VOD = 'https://raw.githubusercontent.com/hebijunge/tvbox-config/main/vod.json';
 const SIZE = 20;
+const ADULT_MARKERS = /(?:成人|色情|情色|成人视频|porn|sex|xxx|xxavs|91av|fqzy|jingpinx|apilsb|ckzy|semaozy|vipdytv|lovedan|jipin|msnii|xingba|laosebi|jkun|thzy|色猫|色逼|老色|精品下|鸡坤|湿园|桃花|番茄)/iu;
 const json = (data, status=200, cache='no-store') => new Response(JSON.stringify(data), {status, headers:{'Content-Type':'application/json; charset=utf-8','Cache-Control':cache,'Access-Control-Allow-Origin':'*','X-Content-Type-Options':'nosniff'}});
 function https(value) {
   try {const u = new URL(value); return u.protocol === 'https:' && !u.username && !u.password && !/[#$]/.test(u.href) ? u.href : '';} catch {return '';}
 }
 function categoryId(s) {
   let h=2166136261;
-  for (const ch of s) {h=Math.imul(h^ch.codePointAt(0),16777619);}
+  for (const ch of s) {h=Mathul(h^ch.codePointAt(0),16777619);}
   return String(h>>>0);
 }
 function text(value, fallback='') {return typeof value==='string' ? value.slice(0,160) : fallback;}
+function canonicalApi(value) {
+  try {
+    const u=new URL(value); u.hash=''; u.hostname=u.hostname.toLowerCase();
+    u.pathname=u.pathname.replace(/\/+/g,'/').replace(/\/$/,'');
+    u.searchParams.delete('ac');
+    return u.toString().replace(/\?$/,'');
+  } catch {return '';}
+}
 function upstreamSite(site, index) {
   const api=text(site?.api);
-  if (site?.type!==1 || !/^https?:\/\//i.test(api)) return null;
-  return {key:'hb-'+text(site.key,String(index)).replace(/[^\w.-]/g,'-').slice(0,80),name:text(site.name,'TVBox 点播源'),type:1,api,searchable:site.searchable===0?0:1,quickSearch:site.quickSearch===0?0:1,filterable:site.filterable===1?1:0,changeable:site.changeable===1?1:0,group:text(site.group,'TVBox 合并点播')};
+  const haystack=[site?.key,site?.name,api].filter(Boolean).join(' ');
+  const identity=canonicalApi(api);
+  if (site?.type!==1 || !/^https?:\/\//i.test(api) || !identity || ADULT_MARKERS.test(haystack)) return null;
+  return {key:'hb-'+index+'-'+text(site.key,'site').replace(/[^\w.-]/g,'-').slice(0,64),name:text(site.name,'TVBox 点播源'),type:1,api,searchable:site.searchable===0?0:1,quickSearch:site.quickSearch===0?0:1,filterable:site.filterable===1?1:0,changeable:site.changeable===1?1:0,group:text(site.group,'TVBox 合并点播'),identity};
 }
 export async function config(origin) {
   const local={key:'mytv-public-vod',name:'MyTV 公版点播（918）',type:1,api:origin+'/api.php/provide/vod/?ac=list',searchable:1,quickSearch:1,filterable:1,changeable:1,group:'MyTV 公版片库'};
@@ -24,8 +35,13 @@ export async function config(origin) {
     const response=await fetch(UPSTREAM_VOD,{cf:{cacheEverything:true,cacheTtl:600},signal:AbortSignal.timeout(8000)});
     if (response.ok) {
       const data=await response.json();
-      const seen=new Set([local.api]);
-      remote=(Array.isArray(data?.sites)?data.sites:[]).map(upstreamSite).filter(site=>site && !seen.has(site.api) && seen.add(site.api)).slice(0,2000);
+      const seen=new Set([canonicalApi(local.api)]);
+      for (const candidate of (Array.isArray(data?.sites)?data.sites:[]).map(upstreamSite)) {
+        if (!candidate || seen.has(candidate.identity) || remote.length>=2000) continue;
+        seen.add(candidate.identity);
+        const {identity,...site}=candidate;
+        remote.push(site);
+      }
     }
   } catch {}
   return {sites:[local,...remote],lives:[{name:'MyTV 授权直播',type:0,url:ROOT+'live.m3u'}]};
