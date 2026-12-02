@@ -1,5 +1,6 @@
 // MyTV-SuperBox: read-only CMS adapter; no video proxy or third-party code execution.
 const ROOT = 'https://raw.githubusercontent.com/OCS0528/MyTV-SuperBox/main/docs/';
+const UPSTREAM_VOD = 'https://raw.githubusercontent.com/hebijunge/tvbox-config/main/vod.json';
 const SIZE = 20;
 const json = (data, status=200, cache='no-store') => new Response(JSON.stringify(data), {status, headers:{'Content-Type':'application/json; charset=utf-8','Cache-Control':cache,'Access-Control-Allow-Origin':'*','X-Content-Type-Options':'nosniff'}});
 function https(value) {
@@ -9,6 +10,25 @@ function categoryId(s) {
   let h=2166136261;
   for (const ch of s) {h=Math.imul(h^ch.codePointAt(0),16777619);}
   return String(h>>>0);
+}
+function text(value, fallback='') {return typeof value==='string' ? value.slice(0,160) : fallback;}
+function upstreamSite(site, index) {
+  const api=text(site?.api);
+  if (site?.type!==1 || !/^https?:\/\//i.test(api)) return null;
+  return {key:'hb-'+text(site.key,String(index)).replace(/[^\w.-]/g,'-').slice(0,80),name:text(site.name,'TVBox 点播源'),type:1,api,searchable:site.searchable===0?0:1,quickSearch:site.quickSearch===0?0:1,filterable:site.filterable===1?1:0,changeable:site.changeable===1?1:0,group:text(site.group,'TVBox 合并点播')};
+}
+export async function config(origin) {
+  const local={key:'mytv-public-vod',name:'MyTV 公版点播（918）',type:1,api:origin+'/api.php/provide/vod/?ac=list',searchable:1,quickSearch:1,filterable:1,changeable:1,group:'MyTV 公版片库'};
+  let remote=[];
+  try {
+    const response=await fetch(UPSTREAM_VOD,{cf:{cacheEverything:true,cacheTtl:600},signal:AbortSignal.timeout(8000)});
+    if (response.ok) {
+      const data=await response.json();
+      const seen=new Set([local.api]);
+      remote=(Array.isArray(data?.sites)?data.sites:[]).map(upstreamSite).filter(site=>site && !seen.has(site.api) && seen.add(site.api)).slice(0,2000);
+    }
+  } catch {}
+  return {sites:[local,...remote],lives:[{name:'MyTV 授权直播',type:0,url:ROOT+'live.m3u'}]};
 }
 export function cms(catalog, params) {
   if (catalog?.schema !== 'mytv-vod-1' || !Array.isArray(catalog.items)) throw Error('Invalid catalog');
@@ -37,11 +57,10 @@ export function cms(catalog, params) {
   const total=list.length;
   return {code:1,msg:'OK',page:pg,pagecount:Math.ceil(total/SIZE),limit:SIZE,total,class:[...categories.values()].sort((a,b)=>a.type_name.localeCompare(b.type_name)),list:selected?list:list.slice((pg-1)*SIZE,pg*SIZE)};
 }
-export function config(origin){return {sites:[{key:'mytv-public-vod',name:'MyTV 公版点播（918）',type:1,api:origin+'/api.php/provide/vod/?ac=list',searchable:1,quickSearch:1,filterable:1,changeable:1,group:'MyTV 公版片库'}],lives:[{name:'MyTV 授权直播',type:0,url:ROOT+'live.m3u'}]};}
 export default {async fetch(request){
   const u=new URL(request.url);
   if(request.method!=='GET')return json({error:'GET only'},405);
-  if(u.pathname==='/config.json')return json(config(u.origin),200,'public, max-age=300');
+  if(u.pathname==='/config.json')return json(await config(u.origin),200,'public, max-age=300');
   if(u.pathname==='/'||u.pathname==='/health')return json({name:'MyTV-SuperBox CMS adapter',config:u.origin+'/config.json',catalog:ROOT+'vod.json',note:'Health endpoint confirms service only; not video playback.'});
   if(!['/api.php/provide/vod','/api.php/provide/vod/'].includes(u.pathname))return json({error:'Not found'},404);
   try {
