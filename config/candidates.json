@@ -5,9 +5,9 @@
       "id": "single-1",
       "name": "饭太硬",
       "category": "single",
-      "enabled": false,
-      "review": "pending",
-      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources.",
+      "enabled": true,
+      "review": "approved",
+      "reason": "Enabled by repository owner on 2026-12-03; availability and compatibility may vary by upstream.",
       "url": "http://www.饭太硬.net/tv",
       "origin": "original"
     },
@@ -15,9 +15,9 @@
       "id": "single-2",
       "name": "肥猫",
       "category": "single",
-      "enabled": false,
-      "review": "pending",
-      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources.",
+      "enabled": true,
+      "review": "approved",
+      "reason": "Enabled by repository owner on 2026-12-03; availability and compatibility may vary by upstream.",
       "url": "http://肥猫.net",
       "origin": "original"
     },
@@ -25,9 +25,9 @@
       "id": "single-3",
       "name": "摸鱼儿",
       "category": "single",
-      "enabled": false,
-      "review": "pending",
-      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources.",
+      "enabled": true,
+      "review": "approved",
+      "reason": "Enabled by repository owner on 2026-12-03; availability and compatibility may vary by upstream.",
       "url": "http://我不是.摸鱼儿.top",
       "origin": "original"
     },
@@ -35,9 +35,9 @@
       "id": "single-4",
       "name": "王二小放牛娃",
       "category": "single",
-      "enabled": false,
-      "review": "pending",
-      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources.",
+      "enabled": true,
+      "review": "approved",
+      "reason": "Enabled by repository owner on 2026-12-03; availability and compatibility may vary by upstream.",
       "url": "http://tvbox.王二小放牛娃.top",
       "origin": "original"
     },
@@ -45,9 +45,9 @@
       "id": "single-5",
       "name": "王小二放牛娃新接口",
       "category": "single",
-      "enabled": false,
-      "review": "pending",
-      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources.",
+      "enabled": true,
+      "review": "approved",
+      "reason": "Enabled by repository owner on 2026-12-03; availability and compatibility may vary by upstream.",
       "url": "https://9280.kstore.vip/newwex.json",
       "origin": "original"
     },
@@ -55,9 +55,9 @@
       "id": "single-6",
       "name": "哈基米",
       "category": "single",
-      "enabled": false,
-      "review": "pending",
-      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources.",
+      "enabled": true,
+      "review": "approved",
+      "reason": "Enabled by repository owner on 2026-12-03; availability and compatibility may vary by upstream.",
       "url": "https://17264.kstore.space/哈基米.png",
       "origin": "original"
     },
@@ -65,9 +65,9 @@
       "id": "single-7",
       "name": "动漫城",
       "category": "single",
-      "enabled": false,
-      "review": "pending",
-      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources.",
+      "enabled": true,
+      "review": "approved",
+      "reason": "Enabled by repository owner on 2026-12-03; availability and compatibility may vary by upstream.",
       "url": "https://www.yingm.cc/dm/dm.json",
       "origin": "original"
     },
@@ -75,9 +75,9 @@
       "id": "single-8",
       "name": "俊佬",
       "category": "single",
-      "enabled": false,
-      "review": "pending",
-      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources.",
+      "enabled": true,
+      "review": "approved",
+      "reason": "Enabled by repository owner on 2026-12-03; availability and compatibility may vary by upstream.",
       "url": "http://home.jundie.top:81/top98.json",
       "origin": "original"
     },
@@ -85,9 +85,9 @@
       "id": "single-9",
       "name": "道长",
       "category": "single",
-      "enabled": false,
-      "review": "pending",
-      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources.",
+      "enabled": true,
+      "review": "approved",
+      "reason": "Enabled by repository owner on 2026-12-03; availability and compatibility may vary by upstream.",
       "url": "https://cdn.gitmirror.com/bb/xduo/libs/master/index.json",
       "origin": "original"
     },
@@ -95,9 +95,9 @@
       "id": "single-10",
       "name": "南风",
       "category": "single",
-      "enabled": false,
-      "review": "pending",
-      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources.",
+      "enabled": true,
+      "review": "approved",
+      "reason": "Enabled by repository owner on 2026-12-03; availability and compatibility may vary by upstream.",
       "url": "https://raw.githubusercontent.com/yoursmile66/TVBox/main/XC.json",
       "origin": "original"
     },
@@ -105,9 +105,9 @@
       "id": "single-11",
       "name": "菜妮丝",
       "category": "single",
-      "enabled": false,
-      "review": "pending",
-      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources.",
+      "enabled": true,
+      "review": "approved",
+      "reason": "Enabled by repository owner on 2026-12-03; availability and compatibility may vary by upstream.",
       "url": "https://tv.菜妮丝.top",
       "origin": "original"
     },
@@ -115,9 +115,9 @@
       "id": "single-12",
       "name": "HG",
       "category": "single",
-      "enabled": false,
-      "review": "pending",
-      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources.",
+      "enabled": true,
+      "review": "approved",
+      "reason": "Enabled by repository owner on 2026-12-03; availability and compatibility may vary by upstream.",
       "url": "https://api.hgyx.vip/hgyx.json",
       "origin": "original"
     },
@@ -125,9 +125,9 @@
       "id": "single-13",
       "name": "dxawi",
       "category": "single",
-      "enabled": false,
-      "review": "pending",
-      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources.",
+      "enabled": true,
+      "review": "approved",
+      "reason": "Enabled by repository owner on 2026-12-03; availability and compatibility may vary by upstream.",
       "url": "https://dxawi.github.io/0/0.json",
       "origin": "original"
     },
@@ -135,9 +135,9 @@
       "id": "single-14",
       "name": "小盒子单仓",
       "category": "single",
-      "enabled": false,
-      "review": "pending",
-      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources.",
+      "enabled": true,
+      "review": "approved",
+      "reason": "Enabled by repository owner on 2026-12-03; availability and compatibility may vary by upstream.",
       "url": "http://xhztv.top/xhz",
       "origin": "original"
     },
@@ -145,9 +145,9 @@
       "id": "single-15",
       "name": "小盒子4K",
       "category": "single",
-      "enabled": false,
-      "review": "pending",
-      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources.",
+      "enabled": true,
+      "review": "approved",
+      "reason": "Enabled by repository owner on 2026-12-03; availability and compatibility may vary by upstream.",
       "url": "http://xhztv.top/4k.json",
       "origin": "original"
     },
@@ -155,9 +155,9 @@
       "id": "single-16",
       "name": "香雅情",
       "category": "single",
-      "enabled": false,
-      "review": "pending",
-      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources.",
+      "enabled": true,
+      "review": "approved",
+      "reason": "Enabled by repository owner on 2026-12-03; availability and compatibility may vary by upstream.",
       "url": "https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQTVBox.json",
       "origin": "original"
     },
@@ -165,9 +165,9 @@
       "id": "single-17",
       "name": "宝盒VIP",
       "category": "single",
-      "enabled": false,
-      "review": "pending",
-      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources.",
+      "enabled": true,
+      "review": "approved",
+      "reason": "Enabled by repository owner on 2026-12-03; availability and compatibility may vary by upstream.",
       "url": "https://raw.githubusercontent.com/guot55/YGBH/main/vip2.json",
       "origin": "original"
     },
@@ -175,9 +175,9 @@
       "id": "single-18",
       "name": "真心",
       "category": "single",
-      "enabled": false,
-      "review": "pending",
-      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources.",
+      "enabled": true,
+      "review": "approved",
+      "reason": "Enabled by repository owner on 2026-12-03; availability and compatibility may vary by upstream.",
       "url": "https://www.252035.xyz/z/FongMi.json",
       "origin": "original"
     },
@@ -185,9 +185,9 @@
       "id": "single-19",
       "name": "高天流云",
       "category": "single",
-      "enabled": false,
-      "review": "pending",
-      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources.",
+      "enabled": true,
+      "review": "approved",
+      "reason": "Enabled by repository owner on 2026-12-03; availability and compatibility may vary by upstream.",
       "url": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/js.json",
       "origin": "original"
     },
@@ -195,9 +195,9 @@
       "id": "single-20",
       "name": "分享",
       "category": "single",
-      "enabled": false,
-      "review": "pending",
-      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources.",
+      "enabled": true,
+      "review": "approved",
+      "reason": "Enabled by repository owner on 2026-12-03; availability and compatibility may vary by upstream.",
       "url": "https://raw.githubusercontent.com/maoystv/6/main/000.json",
       "origin": "original"
     },
@@ -205,9 +205,9 @@
       "id": "single-21",
       "name": "短剧频道",
       "category": "single",
-      "enabled": false,
-      "review": "pending",
-      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources.",
+      "enabled": true,
+      "review": "approved",
+      "reason": "Enabled by repository owner on 2026-12-03; availability and compatibility may vary by upstream.",
       "url": "http://box.ufuzi.com/tv/qq/短剧频道/api.json",
       "origin": "original"
     },
@@ -215,9 +215,9 @@
       "id": "single-22",
       "name": "东篱",
       "category": "single",
-      "enabled": false,
-      "review": "pending",
-      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources.",
+      "enabled": true,
+      "review": "approved",
+      "reason": "Enabled by repository owner on 2026-12-03; availability and compatibility may vary by upstream.",
       "url": "https://raw.githubusercontent.com/chitue/dongliTV/main/api.json",
       "origin": "original"
     },
@@ -225,9 +225,9 @@
       "id": "single-23",
       "name": "嗷呜",
       "category": "single",
-      "enabled": false,
-      "review": "pending",
-      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources.",
+      "enabled": true,
+      "review": "approved",
+      "reason": "Enabled by repository owner on 2026-12-03; availability and compatibility may vary by upstream.",
       "url": "https://9763.kstore.vip/aowu.json",
       "origin": "original"
     },
@@ -235,9 +235,9 @@
       "id": "single-24",
       "name": "L佬",
       "category": "single",
-      "enabled": false,
-      "review": "pending",
-      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources.",
+      "enabled": true,
+      "review": "approved",
+      "reason": "Enabled by repository owner on 2026-12-03; availability and compatibility may vary by upstream.",
       "url": "https://android.lushunming.qzz.io/json/index.json",
       "origin": "original"
     },
@@ -245,9 +245,9 @@
       "id": "single-25",
       "name": "苹果CMS",
       "category": "single",
-      "enabled": false,
-      "review": "pending",
-      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources.",
+      "enabled": true,
+      "review": "approved",
+      "reason": "Enabled by repository owner on 2026-12-03; availability and compatibility may vary by upstream.",
       "url": "https://pastebin.com/raw/gtbKvnE1",
       "origin": "original"
     },
@@ -255,9 +255,9 @@
       "id": "single-26",
       "name": "星光影库",
       "category": "single",
-      "enabled": false,
-      "review": "pending",
-      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources.",
+      "enabled": true,
+      "review": "approved",
+      "reason": "Enabled by repository owner on 2026-12-03; availability and compatibility may vary by upstream.",
       "url": "https://xkykmovie.com/api/tvbox/config",
       "origin": "original"
     },
@@ -265,9 +265,9 @@
       "id": "multi-1",
       "name": "游魂多仓",
       "category": "multi",
-      "enabled": false,
-      "review": "pending",
-      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources.",
+      "enabled": true,
+      "review": "approved",
+      "reason": "Enabled by repository owner on 2026-12-03; availability and compatibility may vary by upstream.",
       "url": "https://www.iyouhun.com/tv/dc",
       "origin": "original"
     },
@@ -275,9 +275,9 @@
       "id": "multi-2",
       "name": "游魂多仓备份",
       "category": "multi",
-      "enabled": false,
-      "review": "pending",
-      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources.",
+      "enabled": true,
+      "review": "approved",
+      "reason": "Enabled by repository owner on 2026-12-03; availability and compatibility may vary by upstream.",
       "url": "https://www.iyouhun.com/tv/yh",
       "origin": "original"
     },
@@ -285,9 +285,9 @@
       "id": "multi-3",
       "name": "潇洒",
       "category": "multi",
-      "enabled": false,
-      "review": "pending",
-      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources.",
+      "enabled": true,
+      "review": "approved",
+      "reason": "Enabled by repository owner on 2026-12-03; availability and compatibility may vary by upstream.",
       "url": "https://9877.kstore.space/AnotherDS/api.json",
       "origin": "original"
     },
@@ -295,9 +295,9 @@
       "id": "multi-4",
       "name": "小盒子多仓",
       "category": "multi",
-      "enabled": false,
-      "review": "pending",
-      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources.",
+      "enabled": true,
+      "review": "approved",
+      "reason": "Enabled by repository owner on 2026-12-03; availability and compatibility may vary by upstream.",
       "url": "http://xhztv.top/dc/",
       "origin": "original"
     },
@@ -305,9 +305,9 @@
       "id": "multi-5",
       "name": "小盒子多仓备份",
       "category": "multi",
-      "enabled": false,
-      "review": "pending",
-      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources.",
+      "enabled": true,
+      "review": "approved",
+      "reason": "Enabled by repository owner on 2026-12-03; availability and compatibility may vary by upstream.",
       "url": "http://xhztv.top/DC.txt",
       "origin": "original"
     },
@@ -315,9 +315,9 @@
       "id": "multi-6",
       "name": "拾光",
       "category": "multi",
-      "enabled": false,
-      "review": "pending",
-      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources.",
+      "enabled": true,
+      "review": "approved",
+      "reason": "Enabled by repository owner on 2026-12-03; availability and compatibility may vary by upstream.",
       "url": "http://xmbjm.fh4u.org/dc.txt",
       "origin": "original"
     },
@@ -325,9 +325,9 @@
       "id": "online-1",
       "name": "游魂直播",
       "category": "online",
-      "enabled": false,
-      "review": "pending",
-      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources.",
+      "enabled": true,
+      "review": "approved",
+      "reason": "Enabled by repository owner on 2026-12-03; availability and compatibility may vary by upstream.",
       "url": "https://www.iyouhun.com/tv/zb",
       "origin": "original"
     },
@@ -335,9 +335,9 @@
       "id": "online-2",
       "name": "直播电视IPV4",
       "category": "online",
-      "enabled": false,
-      "review": "pending",
-      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources.",
+      "enabled": true,
+      "review": "approved",
+      "reason": "Enabled by repository owner on 2026-12-03; availability and compatibility may vary by upstream.",
       "url": "https://live.zbds.top/tv/iptv4.txt",
       "origin": "original"
     },
@@ -345,9 +345,9 @@
       "id": "online-3",
       "name": "咪咕IPTV",
       "category": "online",
-      "enabled": false,
-      "review": "pending",
-      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources.",
+      "enabled": true,
+      "review": "approved",
+      "reason": "Enabled by repository owner on 2026-12-03; availability and compatibility may vary by upstream.",
       "url": "https://develop202.github.io/migu_video/interface.txt",
       "origin": "original"
     },
@@ -355,9 +355,9 @@
       "id": "online-4",
       "name": "Guovin默认",
       "category": "online",
-      "enabled": false,
-      "review": "pending",
-      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources.",
+      "enabled": true,
+      "review": "approved",
+      "reason": "Enabled by repository owner on 2026-12-03; availability and compatibility may vary by upstream.",
       "url": "https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/result.m3u",
       "origin": "original"
     },
@@ -365,9 +365,9 @@
       "id": "online-5",
       "name": "Guovin IPv4",
       "category": "online",
-      "enabled": false,
-      "review": "pending",
-      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources.",
+      "enabled": true,
+      "review": "approved",
+      "reason": "Enabled by repository owner on 2026-12-03; availability and compatibility may vary by upstream.",
       "url": "https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/ipv4/result.m3u",
       "origin": "original"
     },
@@ -375,9 +375,9 @@
       "id": "online-6",
       "name": "Guovin IPv6",
       "category": "online",
-      "enabled": false,
-      "review": "pending",
-      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources.",
+      "enabled": true,
+      "review": "approved",
+      "reason": "Enabled by repository owner on 2026-12-03; availability and compatibility may vary by upstream.",
       "url": "https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/ipv6/result.m3u",
       "origin": "original"
     },
@@ -385,9 +385,9 @@
       "id": "online-7",
       "name": "myIPTV IPv4",
       "category": "online",
-      "enabled": false,
-      "review": "pending",
-      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources.",
+      "enabled": true,
+      "review": "approved",
+      "reason": "Enabled by repository owner on 2026-12-03; availability and compatibility may vary by upstream.",
       "url": "https://raw.githubusercontent.com/suxuang/myIPTV/refs/heads/main/ipv4.m3u",
       "origin": "original"
     },
@@ -395,9 +395,9 @@
       "id": "online-8",
       "name": "myIPTV IPv6",
       "category": "online",
-      "enabled": false,
-      "review": "pending",
-      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources.",
+      "enabled": true,
+      "review": "approved",
+      "reason": "Enabled by repository owner on 2026-12-03; availability and compatibility may vary by upstream.",
       "url": "https://raw.githubusercontent.com/suxuang/myIPTV/refs/heads/main/ipv6.m3u",
       "origin": "original"
     },
@@ -405,9 +405,9 @@
       "id": "ipv4-2",
       "name": "直播电视M3U",
       "category": "ipv4",
-      "enabled": false,
-      "review": "pending",
-      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources.",
+      "enabled": true,
+      "review": "approved",
+      "reason": "Enabled by repository owner on 2026-12-03; availability and compatibility may vary by upstream.",
       "url": "https://live.zbds.top/tv/iptv4.m3u",
       "origin": "original"
     },
@@ -415,9 +415,9 @@
       "id": "ipv4-3",
       "name": "BurningC4",
       "category": "ipv4",
-      "enabled": false,
-      "review": "pending",
-      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources.",
+      "enabled": true,
+      "review": "approved",
+      "reason": "Enabled by repository owner on 2026-12-03; availability and compatibility may vary by upstream.",
       "url": "https://raw.githubusercontent.com/BurningC4/Chinese-IPTV/master/TV-IPV4.m3u",
       "origin": "original"
     },
@@ -425,9 +425,9 @@
       "id": "ipv4-4",
       "name": "茶客",
       "category": "ipv4",
-      "enabled": false,
-      "review": "pending",
-      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources.",
+      "enabled": true,
+      "review": "approved",
+      "reason": "Enabled by repository owner on 2026-12-03; availability and compatibility may vary by upstream.",
       "url": "https://raw.githubusercontent.com/vamoschuck/TV/main/M3U",
       "origin": "original"
     },
@@ -435,9 +435,9 @@
       "id": "ipv6-1",
       "name": "直播电视TXT",
       "category": "ipv6",
-      "enabled": false,
-      "review": "pending",
-      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources.",
+      "enabled": true,
+      "review": "approved",
+      "reason": "Enabled by repository owner on 2026-12-03; availability and compatibility may vary by upstream.",
       "url": "https://live.zbds.top/tv/iptv6.txt",
       "origin": "original"
     },
@@ -445,9 +445,9 @@
       "id": "ipv6-2",
       "name": "直播电视M3U",
       "category": "ipv6",
-      "enabled": false,
-      "review": "pending",
-      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources.",
+      "enabled": true,
+      "review": "approved",
+      "reason": "Enabled by repository owner on 2026-12-03; availability and compatibility may vary by upstream.",
       "url": "https://live.zbds.top/tv/iptv6.m3u",
       "origin": "original"
     },
@@ -455,9 +455,9 @@
       "id": "ipv6-3",
       "name": "范明明",
       "category": "ipv6",
-      "enabled": false,
-      "review": "pending",
-      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources.",
+      "enabled": true,
+      "review": "approved",
+      "reason": "Enabled by repository owner on 2026-12-03; availability and compatibility may vary by upstream.",
       "url": "https://raw.githubusercontent.com/fanmingming/live/main/tv/m3u/ipv6.m3u",
       "origin": "original"
     },
@@ -465,9 +465,9 @@
       "id": "ipv6-4",
       "name": "范明明镜像",
       "category": "ipv6",
-      "enabled": false,
-      "review": "pending",
-      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources.",
+      "enabled": true,
+      "review": "approved",
+      "reason": "Enabled by repository owner on 2026-12-03; availability and compatibility may vary by upstream.",
       "url": "https://live.fanmingming.cn/tv/m3u/ipv6.m3u",
       "origin": "original"
     },
@@ -475,9 +475,9 @@
       "id": "ipv6-5",
       "name": "YueChan",
       "category": "ipv6",
-      "enabled": false,
-      "review": "pending",
-      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources.",
+      "enabled": true,
+      "review": "approved",
+      "reason": "Enabled by repository owner on 2026-12-03; availability and compatibility may vary by upstream.",
       "url": "https://raw.githubusercontent.com/YueChan/Live/main/IPTV.m3u",
       "origin": "original"
     },
@@ -485,9 +485,9 @@
       "id": "mixed-1",
       "name": "Kimentanm",
       "category": "mixed",
-      "enabled": false,
-      "review": "pending",
-      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources.",
+      "enabled": true,
+      "review": "approved",
+      "reason": "Enabled by repository owner on 2026-12-03; availability and compatibility may vary by upstream.",
       "url": "https://raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u",
       "origin": "original"
     },
@@ -495,9 +495,9 @@
       "id": "mixed-2",
       "name": "BigBigGrandG",
       "category": "mixed",
-      "enabled": false,
-      "review": "pending",
-      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources.",
+      "enabled": true,
+      "review": "approved",
+      "reason": "Enabled by repository owner on 2026-12-03; availability and compatibility may vary by upstream.",
       "url": "https://raw.githubusercontent.com/BigBigGrandG/IPTV-URL/release/Gather.m3u",
       "origin": "original"
     },
@@ -505,9 +505,9 @@
       "id": "mixed-3",
       "name": "YanG",
       "category": "mixed",
-      "enabled": false,
-      "review": "pending",
-      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources.",
+      "enabled": true,
+      "review": "approved",
+      "reason": "Enabled by repository owner on 2026-12-03; availability and compatibility may vary by upstream.",
       "url": "https://raw.githubusercontent.com/YanG-1989/m3u/main/Gather.m3u",
       "origin": "original"
     },
@@ -515,9 +515,9 @@
       "id": "overseas-1",
       "name": "JackTV",
       "category": "overseas",
-      "enabled": false,
-      "review": "pending",
-      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources.",
+      "enabled": true,
+      "review": "approved",
+      "reason": "Enabled by repository owner on 2026-12-03; availability and compatibility may vary by upstream.",
       "url": "https://php.946985.filegear-sg.me/jackTV.m3u",
       "origin": "original"
     },
@@ -525,9 +525,9 @@
       "id": "overseas-2",
       "name": "iptv-org全球",
       "category": "overseas",
-      "enabled": false,
-      "review": "pending",
-      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources.",
+      "enabled": true,
+      "review": "approved",
+      "reason": "Enabled by repository owner on 2026-12-03; availability and compatibility may vary by upstream.",
       "url": "https://iptv-org.github.io/iptv/index.m3u",
       "origin": "original"
     },
@@ -535,9 +535,9 @@
       "id": "overseas-3",
       "name": "EPG中国大陆",
       "category": "overseas",
-      "enabled": false,
-      "review": "pending",
-      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources.",
+      "enabled": true,
+      "review": "approved",
+      "reason": "Enabled by repository owner on 2026-12-03; availability and compatibility may vary by upstream.",
       "url": "https://epg.pw/test_channels.m3u",
       "origin": "original"
     },
@@ -545,9 +545,9 @@
       "id": "overseas-4",
       "name": "EPG香港",
       "category": "overseas",
-      "enabled": false,
-      "review": "pending",
-      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources.",
+      "enabled": true,
+      "review": "approved",
+      "reason": "Enabled by repository owner on 2026-12-03; availability and compatibility may vary by upstream.",
       "url": "https://epg.pw/test_channels_hong_kong.m3u",
       "origin": "original"
     },
@@ -555,9 +555,9 @@
       "id": "overseas-5",
       "name": "EPG澳门",
       "category": "overseas",
-      "enabled": false,
-      "review": "pending",
-      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources.",
+      "enabled": true,
+      "review": "approved",
+      "reason": "Enabled by repository owner on 2026-12-03; availability and compatibility may vary by upstream.",
       "url": "https://epg.pw/test_channels_macau.m3u",
       "origin": "original"
     },
@@ -565,9 +565,9 @@
       "id": "overseas-6",
       "name": "EPG台湾",
       "category": "overseas",
-      "enabled": false,
-      "review": "pending",
-      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources.",
+      "enabled": true,
+      "review": "approved",
+      "reason": "Enabled by repository owner on 2026-12-03; availability and compatibility may vary by upstream.",
       "url": "https://epg.pw/test_channels_taiwan.m3u",
       "origin": "original"
     },
@@ -575,9 +575,9 @@
       "id": "overseas-7",
       "name": "iptv-org台湾",
       "category": "overseas",
-      "enabled": false,
-      "review": "pending",
-      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources.",
+      "enabled": true,
+      "review": "approved",
+      "reason": "Enabled by repository owner on 2026-12-03; availability and compatibility may vary by upstream.",
       "url": "https://iptv-org.github.io/iptv/countries/tw.m3u",
       "origin": "original"
     },
@@ -585,9 +585,9 @@
       "id": "overseas-8",
       "name": "EPG新加坡",
       "category": "overseas",
-      "enabled": false,
-      "review": "pending",
-      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources.",
+      "enabled": true,
+      "review": "approved",
+      "reason": "Enabled by repository owner on 2026-12-03; availability and compatibility may vary by upstream.",
       "url": "https://epg.pw/test_channels_singapore.m3u",
       "origin": "original"
     },
@@ -595,9 +595,9 @@
       "id": "overseas-9",
       "name": "EPG马来西亚",
       "category": "overseas",
-      "enabled": false,
-      "review": "pending",
-      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources.",
+      "enabled": true,
+      "review": "approved",
+      "reason": "Enabled by repository owner on 2026-12-03; availability and compatibility may vary by upstream.",
       "url": "https://epg.pw/test_channels_malaysia.m3u",
       "origin": "original"
     },
@@ -605,9 +605,9 @@
       "id": "overseas-10",
       "name": "Free-TV",
       "category": "overseas",
-      "enabled": false,
-      "review": "pending",
-      "reason": "Original candidate; verify redistribution rights, format and availability before adding URL to active sources.",
+      "enabled": true,
+      "review": "approved",
+      "reason": "Enabled by repository owner on 2026-12-03; availability and compatibility may vary by upstream.",
       "url": "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlist.m3u8",
       "origin": "original"
     },
@@ -617,9 +617,9 @@
       "url": "https://raw.githubusercontent.com/Jsnzkpg/Jsnzkpg/Jsnzkpg/Jsnzkpg",
       "category": "single",
       "origin": "dayu user supplied snapshot 2026-11-30",
-      "enabled": false,
-      "review": "pending",
-      "reason": "Unverified rights and compatibility; not included in published subscriptions."
+      "enabled": true,
+      "review": "approved",
+      "reason": "Enabled by repository owner on 2026-12-03; availability and compatibility may vary by upstream."
     },
     {
       "id": "dayu-2",
@@ -627,9 +627,9 @@
       "url": "http://150.158.52.248/tgyg/bbm.json",
       "category": "single",
       "origin": "dayu user supplied snapshot 2026-11-30",
-      "enabled": false,
-      "review": "pending",
-      "reason": "Unverified rights and compatibility; not included in published subscriptions."
+      "enabled": true,
+      "review": "approved",
+      "reason": "Enabled by repository owner on 2026-12-03; availability and compatibility may vary by upstream."
     },
     {
       "id": "dayu-3",
@@ -637,9 +637,9 @@
       "url": "http://宝盒接口.top",
       "category": "single",
       "origin": "dayu user supplied snapshot 2026-11-30",
-      "enabled": false,
-      "review": "pending",
-      "reason": "Unverified rights and compatibility; not included in published subscriptions."
+      "enabled": true,
+      "review": "approved",
+      "reason": "Enabled by repository owner on 2026-12-03; availability and compatibility may vary by upstream."
     },
     {
       "id": "dayu-4",
@@ -647,9 +647,9 @@
       "url": "http://www.饭太硬.cc/tv",
       "category": "single",
       "origin": "dayu user supplied snapshot 2026-11-30",
-      "enabled": false,
-      "review": "pending",
-      "reason": "Unverified rights and compatibility; not included in published subscriptions."
+      "enabled": true,
+      "review": "approved",
+      "reason": "Enabled by repository owner on 2026-12-03; availability and compatibility may vary by upstream."
     },
     {
       "id": "dayu-5",
@@ -657,9 +657,9 @@
       "url": "http://www.饭太硬.art/tv",
       "category": "single",
       "origin": "dayu user supplied snapshot 2026-11-30",
-      "enabled": false,
-      "review": "pending",
-      "reason": "Unverified rights and compatibility; not included in published subscriptions."
+      "enabled": true,
+      "review": "approved",
+      "reason": "Enabled by repository owner on 2026-12-03; availability and compatibility may vary by upstream."
     },
     {
       "id": "dayu-6",
@@ -667,9 +667,9 @@
       "url": "http://fty.888484.xyz/tv",
       "category": "single",
       "origin": "dayu user supplied snapshot 2026-11-30",
-      "enabled": false,
-      "review": "pending",
-      "reason": "Unverified rights and compatibility; not included in published subscriptions."
+      "enabled": true,
+      "review": "approved",
+      "reason": "Enabled by repository owner on 2026-12-03; availability and compatibility may vary by upstream."
     },
     {
       "id": "dayu-7",
@@ -677,9 +677,9 @@
       "url": "http://fty.333232.xyz/tv",
       "category": "single",
       "origin": "dayu user supplied snapshot 2026-11-30",
-      "enabled": false,
-      "review": "pending",
-      "reason": "Unverified rights and compatibility; not included in published subscriptions."
+      "enabled": true,
+      "review": "approved",
+      "reason": "Enabled by repository owner on 2026-12-03; availability and compatibility may vary by upstream."
     },
     {
       "id": "dayu-8",
@@ -687,9 +687,9 @@
       "url": "http://www.英格里希嗷呜.top/tv",
       "category": "single",
       "origin": "dayu user supplied snapshot 2026-11-30",
-      "enabled": false,
-      "review": "pending",
-      "reason": "Unverified rights and compatibility; not included in published subscriptions."
+      "enabled": true,
+      "review": "approved",
+      "reason": "Enabled by repository owner on 2026-12-03; availability and compatibility may vary by upstream."
     },
     {
       "id": "dayu-9",
@@ -697,9 +697,9 @@
       "url": "https://9280.kstore.vip/aiwex.json",
       "category": "single",
       "origin": "dayu user supplied snapshot 2026-11-30",
-      "enabled": false,
-      "review": "pending",
-      "reason": "Unverified rights and compatibility; not included in published subscriptions."
+      "enabled": true,
+      "review": "approved",
+      "reason": "Enabled by repository owner on 2026-12-03; availability and compatibility may vary by upstream."
     },
     {
       "id": "dayu-10",
@@ -707,9 +707,9 @@
       "url": "https://9280.kstore.space/aiwex.json",
       "category": "single",
       "origin": "dayu user supplied snapshot 2026-11-30",
-      "enabled": false,
-      "review": "pending",
-      "reason": "Unverified rights and compatibility; not included in published subscriptions."
+      "enabled": true,
+      "review": "approved",
+      "reason": "Enabled by repository owner on 2026-12-03; availability and compatibility may vary by upstream."
     },
     {
       "id": "dayu-11",
@@ -717,9 +717,9 @@
       "url": "http://fish.y456y.com",
       "category": "single",
       "origin": "dayu user supplied snapshot 2026-11-30",
-      "enabled": false,
-      "review": "pending",
-      "reason": "Unverified rights and compatibility; not included in published subscriptions."
+      "enabled": true,
+      "review": "approved",
+      "reason": "Enabled by repository owner on 2026-12-03; availability and compatibility may vary by upstream."
     },
     {
       "id": "dayu-12",
@@ -727,9 +727,9 @@
       "url": "https://zhangqun1818.serv00.net/zq/api.json",
       "category": "single",
       "origin": "dayu user supplied snapshot 2026-11-30",
-      "enabled": false,
-      "review": "pending",
-      "reason": "Unverified rights and compatibility; not included in published subscriptions."
+      "enabled": true,
+      "review": "approved",
+      "reason": "Enabled by repository owner on 2026-12-03; availability and compatibility may vary by upstream."
     },
     {
       "id": "dayu-13",
@@ -737,9 +737,9 @@
       "url": "https://ztha.top/TVBox/thdjk.json",
       "category": "single",
       "origin": "dayu user supplied snapshot 2026-11-30",
-      "enabled": false,
-      "review": "pending",
-      "reason": "Unverified rights and compatibility; not included in published subscriptions."
+      "enabled": true,
+      "review": "approved",
+      "reason": "Enabled by repository owner on 2026-12-03; availability and compatibility may vary by upstream."
     },
     {
       "id": "dayu-14",
@@ -747,9 +747,9 @@
       "url": "https://szyyds.cn/tv/x.json",
       "category": "single",
       "origin": "dayu user supplied snapshot 2026-11-30",
-      "enabled": false,
-      "review": "pending",
-      "reason": "Unverified rights and compatibility; not included in published subscriptions."
+      "enabled": true,
+      "review": "approved",
+      "reason": "Enabled by repository owner on 2026-12-03; availability and compatibility may vary by upstream."
     },
     {
       "id": "dayu-15",
@@ -757,9 +757,9 @@
       "url": "https://gh-proxy.com/raw.githubusercontent.com/zhoujck/config/main/box",
       "category": "single",
       "origin": "dayu user supplied snapshot 2026-11-30",
-      "enabled": false,
-      "review": "pending",
-      "reason": "Unverified rights and compatibility; not included in published subscriptions."
+      "enabled": true,
+      "review": "approved",
+      "reason": "Enabled by repository owner on 2026-12-03; availability and compatibility may vary by upstream."
     },
     {
       "id": "dayu-16",
@@ -767,9 +767,9 @@
       "url": "https://gh-proxy.org/raw.githubusercontent.com/ggrrttyyiii/CatVodSpider/refs/heads/main/json/demo.json",
       "category": "single",
       "origin": "dayu user supplied snapshot 2026-11-30",
-      "enabled": false,
-      "review": "pending",
-      "reason": "Unverified rights and compatibility; not included in published subscriptions."
+      "enabled": true,
+      "review": "approved",
+      "reason": "Enabled by repository owner on 2026-12-03; availability and compatibility may vary by upstream."
     },
     {
       "id": "dayu-17",
@@ -777,9 +777,9 @@
       "url": "https://gh-proxy.com/raw.githubusercontent.com/yw88075/tvbox/main/yw.json",
       "category": "single",
       "origin": "dayu user supplied snapshot 2026-11-30",
-      "enabled": false,
-      "review": "pending",
-      "reason": "Unverified rights and compatibility; not included in published subscriptions."
+      "enabled": true,
+      "review": "approved",
+      "reason": "Enabled by repository owner on 2026-12-03; availability and compatibility may vary by upstream."
     },
     {
       "id": "dayu-18",
@@ -787,9 +787,9 @@
       "url": "https://clun.top/box.json",
       "category": "single",
       "origin": "dayu user supplied snapshot 2026-11-30",
-      "enabled": false,
-      "review": "pending",
-      "reason": "Unverified rights and compatibility; not included in published subscriptions."
+      "enabled": true,
+      "review": "approved",
+      "reason": "Enabled by repository owner on 2026-12-03; availability and compatibility may vary by upstream."
     },
     {
       "id": "dayu-19",
@@ -797,9 +797,9 @@
       "url": "https://11405.kstore.space/xiaye/qk4k.json",
       "category": "single",
       "origin": "dayu user supplied snapshot 2026-11-30",
-      "enabled": false,
-      "review": "pending",
-      "reason": "Unverified rights and compatibility; not included in published subscriptions."
+      "enabled": true,
+      "review": "approved",
+      "reason": "Enabled by repository owner on 2026-12-03; availability and compatibility may vary by upstream."
     },
     {
       "id": "dayu-20",
@@ -807,9 +807,9 @@
       "url": "https://jihulab.com/jyqhkd/kd/-/raw/main/kai.json",
       "category": "single",
       "origin": "dayu user supplied snapshot 2026-11-30",
-      "enabled": false,
-      "review": "pending",
-      "reason": "Unverified rights and compatibility; not included in published subscriptions."
+      "enabled": true,
+      "review": "approved",
+      "reason": "Enabled by repository owner on 2026-12-03; availability and compatibility may vary by upstream."
     },
     {
       "id": "dayu-21",
@@ -817,9 +817,9 @@
       "url": "https://chigua.eu.org",
       "category": "single",
       "origin": "dayu user supplied snapshot 2026-11-30",
-      "enabled": false,
-      "review": "pending",
-      "reason": "Unverified rights and compatibility; not included in published subscriptions."
+      "enabled": true,
+      "review": "approved",
+      "reason": "Enabled by repository owner on 2026-12-03; availability and compatibility may vary by upstream."
     },
     {
       "id": "dayu-22",
@@ -827,9 +827,9 @@
       "url": "https://cccimg.com/down.php/7d1f30263b3f2bf3deda2d7faeef4844.zhen6",
       "category": "single",
       "origin": "dayu user supplied snapshot 2026-11-30",
-      "enabled": false,
-      "review": "pending",
-      "reason": "Unverified rights and compatibility; not included in published subscriptions."
+      "enabled": true,
+      "review": "approved",
+      "reason": "Enabled by repository owner on 2026-12-03; availability and compatibility may vary by upstream."
     },
     {
       "id": "dayu-23",
@@ -837,9 +837,9 @@
       "url": "https://gh-proxy.com/raw.githubusercontent.com/IY-CPU/IY/main/天神IY.png",
       "category": "single",
       "origin": "dayu user supplied snapshot 2026-11-30",
-      "enabled": false,
-      "review": "pending",
-      "reason": "Unverified rights and compatibility; not included in published subscriptions."
+      "enabled": true,
+      "review": "approved",
+      "reason": "Enabled by repository owner on 2026-12-03; availability and compatibility may vary by upstream."
     },
     {
       "id": "dayu-24",
@@ -847,9 +847,9 @@
       "url": "https://gitlab.com/noimank/tvbox/-/raw/main/tvbox1.json",
       "category": "single",
       "origin": "dayu user supplied snapshot 2026-11-30",
-      "enabled": false,
-      "review": "pending",
-      "reason": "Unverified rights and compatibility; not included in published subscriptions."
+      "enabled": true,
+      "review": "approved",
+      "reason": "Enabled by repository owner on 2026-12-03; availability and compatibility may vary by upstream."
     },
     {
       "id": "dayu-25",
@@ -857,9 +857,9 @@
       "url": "https://gh-proxy.com/raw.githubusercontent.com//gaotianliuyun/gao/master/0827.json",
       "category": "single",
       "origin": "dayu user supplied snapshot 2026-11-30",
-      "enabled": false,
-      "review": "pending",
-      "reason": "Unverified rights and compatibility; not included in published subscriptions."
+      "enabled": true,
+      "review": "approved",
+      "reason": "Enabled by repository owner on 2026-12-03; availability and compatibility may vary by upstream."
     },
     {
       "id": "dayu-26",
@@ -867,9 +867,9 @@
       "url": "https://gh-proxy.com/raw.githubusercontent.com/gaotianliuyun/gao/master/XYQ.json",
       "category": "single",
       "origin": "dayu user supplied snapshot 2026-11-30",
-      "enabled": false,
-      "review": "pending",
-      "reason": "Unverified rights and compatibility; not included in published subscriptions."
+      "enabled": true,
+      "review": "approved",
+      "reason": "Enabled by repository owner on 2026-12-03; availability and compatibility may vary by upstream."
     },
     {
       "id": "dayu-27",
@@ -877,9 +877,9 @@
       "url": "https://jihulab.com/jyqhkd1/kai/-/raw/main/机缘巧盒凯弟.json",
       "category": "single",
       "origin": "dayu user supplied snapshot 2026-11-30",
-      "enabled": false,
-      "review": "pending",
-      "reason": "Unverified rights and compatibility; not included in published subscriptions."
+      "enabled": true,
+      "review": "approved",
+      "reason": "Enabled by repository owner on 2026-12-03; availability and compatibility may vary by upstream."
     },
     {
       "id": "dayu-28",
@@ -887,9 +887,9 @@
       "url": "https://play.iptv365.org/香雅情/api.json",
       "category": "single",
       "origin": "dayu user supplied snapshot 2026-11-30",
-      "enabled": false,
-      "review": "pending",
-      "reason": "Unverified rights and compatibility; not included in published subscriptions."
+      "enabled": true,
+      "review": "approved",
+      "reason": "Enabled by repository owner on 2026-12-03; availability and compatibility may vary by upstream."
     },
     {
       "id": "dayu-29",
@@ -897,9 +897,9 @@
       "url": "http://www.y456y.com",
       "category": "single",
       "origin": "dayu user supplied snapshot 2026-11-30",
-      "enabled": false,
-      "review": "pending",
-      "reason": "Unverified rights and compatibility; not included in published subscriptions."
+      "enabled": true,
+      "review": "approved",
+      "reason": "Enabled by repository owner on 2026-12-03; availability and compatibility may vary by upstream."
     },
     {
       "id": "dayu-30",
@@ -907,9 +907,9 @@
       "url": "http://itv666.cc/aowu/config.webp",
       "category": "single",
       "origin": "dayu user supplied snapshot 2026-11-30",
-      "enabled": false,
-      "review": "pending",
-      "reason": "Unverified rights and compatibility; not included in published subscriptions."
+      "enabled": true,
+      "review": "approved",
+      "reason": "Enabled by repository owner on 2026-12-03; availability and compatibility may vary by upstream."
     },
     {
       "id": "dayu-31",
@@ -917,9 +917,9 @@
       "url": "https://9877.kstore.space/sun.json",
       "category": "single",
       "origin": "dayu user supplied snapshot 2026-11-30",
-      "enabled": false,
-      "review": "pending",
-      "reason": "Unverified rights and compatibility; not included in published subscriptions."
+      "enabled": true,
+      "review": "approved",
+      "reason": "Enabled by repository owner on 2026-12-03; availability and compatibility may vary by upstream."
     },
     {
       "id": "dayu-32",
@@ -927,9 +927,9 @@
       "url": "https://0.wudaozhe.net/5/tv少儿.json",
       "category": "single",
       "origin": "dayu user supplied snapshot 2026-11-30",
-      "enabled": false,
-      "review": "pending",
-      "reason": "Unverified rights and compatibility; not included in published subscriptions."
+      "enabled": true,
+      "review": "approved",
+      "reason": "Enabled by repository owner on 2026-12-03; availability and compatibility may vary by upstream."
     }
   ],
   "import_summary": {
