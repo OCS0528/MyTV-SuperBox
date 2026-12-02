@@ -110,10 +110,11 @@ def update_vod(sources):
 
 def main():
     config = json.loads((ROOT / "config/sources.json").read_text(encoding="utf-8"))
+    candidates = json.loads((ROOT / "config/candidates.json").read_text(encoding="utf-8"))
     vod = update_vod(config["sources"])
     rows = {}
     report = []
-    write("multi.json", render(config["sources"])+"\n")
+    write("multi.json", render(config["sources"], candidates.get("records", []))+"\n")
     for source in config["sources"]:
         if not source.get("enabled") or not source.get("permission") or source.get("format", "m3u") != "m3u":
             continue
