@@ -37,7 +37,7 @@ export function cms(catalog, params) {
   const total=list.length;
   return {code:1,msg:'OK',page:pg,pagecount:Math.ceil(total/SIZE),limit:SIZE,total,class:[...categories.values()].sort((a,b)=>a.type_name.localeCompare(b.type_name)),list:selected?list:list.slice((pg-1)*SIZE,pg*SIZE)};
 }
-export function config(origin){return {sites:[{key:'mytv-public-vod',name:'MyTV 授权公开片库',type:1,api:origin+'/api.php/provide/vod/',searchable:1,quickSearch:1,filterable:0}],lives:[{name:'MyTV 授权直播',type:0,url:ROOT+'live.m3u'}]};}
+export function config(origin){return {sites:[{key:'mytv-public-vod',name:'MyTV 公版点播（918）',type:1,api:origin+'/api.php/provide/vod/?ac=list',searchable:1,quickSearch:1,filterable:1,changeable:1,group:'MyTV 公版片库'}],lives:[{name:'MyTV 授权直播',type:0,url:ROOT+'live.m3u'}]};}
 export default {async fetch(request){
   const u=new URL(request.url);
   if(request.method!=='GET')return json({error:'GET only'},405);
