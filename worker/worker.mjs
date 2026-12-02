@@ -1,40 +1,12 @@
-// Read-only TVBox CMS config aggregator; no video proxy or third-party code execution.
-const ROOT='https://raw.githubusercontent.com/OCS0528/MyTV-SuperBox/main/docs/';
-const UPSTREAM_VOD='https://raw.githubusercontent.com/hebijunge/tvbox-config/main/vod.json';
-const SIZE=20;
+// Read-only, cleaned TVBox configuration aggregator.
+const CONFIGS=[
+'https://raw.githubusercontent.com/hebijunge/tvbox-config/main/vod.json','http://www.饭太硬.net/tv','http://肥猫.net','http://我不是.摸鱼儿.top','http://tvbox.王二小放牛娃.top','https://9280.kstore.vip/newwex.json','https://17264.kstore.space/哈基米.png','https://www.yingm.cc/dm/dm.json','http://home.jundie.top:81/top98.json','https://cdn.gitmirror.com/bb/xduo/libs/master/index.json','https://raw.githubusercontent.com/yoursmile66/TVBox/main/XC.json','https://tv.菜妮丝.top','https://api.hgyx.vip/hgyx.json','https://dxawi.github.io/0/0.json','http://xhztv.top/xhz','http://xhztv.top/4k.json','https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQTVBox.json','https://raw.githubusercontent.com/guot55/YGBH/main/vip2.json','https://www.252035.xyz/z/FongMi.json','https://raw.githubusercontent.com/gaotianliuyun/gao/master/js.json','https://raw.githubusercontent.com/maoystv/6/main/000.json','http://box.ufuzi.com/tv/qq/短剧频道/api.json','https://raw.githubusercontent.com/chitue/dongliTV/main/api.json','https://9763.kstore.vip/aowu.json','https://android.lushunming.qzz.io/json/index.json','https://pastebin.com/raw/gtbKvnE1','https://xkykmovie.com/api/tvbox/config','https://www.iyouhun.com/tv/dc','https://www.iyouhun.com/tv/yh','https://9877.kstore.space/AnotherDS/api.json','http://xhztv.top/dc/','http://xhztv.top/DC.txt','http://xmbjm.fh4u.org/dc.txt'];
+const LIVE=[
+['游魂直播','https://www.iyouhun.com/tv/zb'],['IPTV4','https://live.zbds.top/tv/iptv4.m3u'],['咪咕 IPTV','https://develop202.github.io/migu_video/interface.txt'],['IPTV 默认','https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/result.m3u'],['IPTV IPv4','https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/ipv4/result.m3u'],['IPTV IPv6','https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/ipv6/result.m3u'],['myIPTV IPv4','https://raw.githubusercontent.com/suxuang/myIPTV/refs/heads/main/ipv4.m3u'],['myIPTV IPv6','https://raw.githubusercontent.com/suxuang/myIPTV/refs/heads/main/ipv6.m3u'],['BurningC4 IPv4','https://raw.githubusercontent.com/BurningC4/Chinese-IPTV/master/TV-IPV4.m3u'],['茶客','https://raw.githubusercontent.com/vamoschuck/TV/main/M3U'],['范明明 IPv6','https://raw.githubusercontent.com/fanmingming/live/main/tv/m3u/ipv6.m3u'],['YueChan','https://raw.githubusercontent.com/YueChan/Live/main/IPTV.m3u'],['Kimentanm','https://raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u'],['BigBigGrandG','https://raw.githubusercontent.com/BigBigGrandG/IPTV-URL/release/Gather.m3u'],['YanG 集合','https://raw.githubusercontent.com/YanG-1989/m3u/main/Gather.m3u'],['JackTV','https://php.946985.filegear-sg.me/jackTV.m3u'],['IPTV-org 全球','https://iptv-org.github.io/iptv/index.m3u'],['IPTV-org 台湾','https://iptv-org.github.io/iptv/countries/tw.m3u'],['Free-TV','https://raw.githubusercontent.com/Free-TV/IPTV/master/playlist.m3u8'],['虎牙一起看','https://sub.ottiptv.cc/huyayqk.m3u'],['斗鱼一起看','https://sub.ottiptv.cc/douyuyqk.m3u'],['YY 轮播','https://sub.ottiptv.cc/yylunbo.m3u'],['哔哩哔哩直播','https://sub.ottiptv.cc/bililive.m3u']];
 const ADULT=/(?:成人|色情|情色|成人视频|porn|sex|xxx|xxavs|91av|fqzy|jingpinx|apilsb|ckzy|semaozy|vipdytv|lovedan|jipin|msnii|xingba|laosebi|jkun|thzy|色猫|色逼|老色|精品下|鸡坤|湿园|桃花|番茄)/iu;
-const json=(data,status=200,cache='no-store')=>new Response(JSON.stringify(data),{status,headers:{'Content-Type':'application/json; charset=utf-8','Cache-Control':cache,'Access-Control-Allow-Origin':'*','X-Content-Type-Options':'nosniff'}});
-function https(value){try{const u=new URL(value);return u.protocol==='https:'&&!u.username&&!u.password&&!/[#$]/.test(u.href)?u.href:'';}catch{return '';}}
-function categoryId(s){let h=2166136261;for(const ch of s)h=Math.imul(h^ch.codePointAt(0),16777619);return String(h>>>0);}
-function text(value,fallback=''){return typeof value==='string'?value.slice(0,160):fallback;}
-function canonicalApi(value){try{const u=new URL(value);u.hash='';u.hostname=u.hostname.toLowerCase();u.pathname=u.pathname.replace(/\/+/g,'/').replace(/\/$/,'');u.searchParams.delete('ac');return u.toString().replace(/\?$/,'');}catch{return '';}}
-function upstreamSite(site,index){
- const api=text(site?.api),identity=canonicalApi(api),haystack=[site?.key,site?.name,api].filter(Boolean).join(' ');
- if(site?.type!==1||!/^https?:\/\//i.test(api)||!identity||ADULT.test(haystack))return null;
- return {key:'hb-'+index+'-'+text(site.key,'site').replace(/[^\w.-]/g,'-').slice(0,64),name:text(site.name,'TVBox 点播源'),type:1,api,searchable:site.searchable===0?0:1,quickSearch:site.quickSearch===0?0:1,filterable:site.filterable===1?1:0,changeable:site.changeable===1?1:0,group:text(site.group,'TVBox 合并点播'),identity};
-}
-export async function config(){
- const remote=[];
- try{const response=await fetch(UPSTREAM_VOD,{cf:{cacheEverything:true,cacheTtl:600},signal:AbortSignal.timeout(8000)});
-  if(response.ok){const data=await response.json(),seen=new Set();
-   for(const candidate of (Array.isArray(data?.sites)?data.sites:[]).map(upstreamSite)){if(!candidate||seen.has(candidate.identity)||remote.length>=2000)continue;seen.add(candidate.identity);const {identity,...site}=candidate;remote.push(site);}
-  }
- }catch{}
- return {sites:remote,lives:[{name:'MyTV 授权直播',type:0,url:ROOT+'live.m3u'}]};
-}
-export function cms(catalog,params){
- if(catalog?.schema!=='mytv-vod-1'||!Array.isArray(catalog.items))throw Error('Invalid catalog');
- const categories=new Map(),ids=new Set(),entries=[];
- for(const item of catalog.items){const url=https(item?.url);if(!url||!/^[a-f0-9]{24}$/i.test(item?.id||'')||!item.title)continue;const id=String(parseInt(item.id.slice(0,12),16));if(ids.has(id))continue;ids.add(id);const category=String(item.category||'Other'),tid=categoryId(category);categories.set(tid,{type_id:tid,type_name:category});entries.push({vod_id:id,type_id:tid,type_name:category,vod_name:String(item.title),vod_pic:https(item.poster),vod_year:String(item.attributes?.year||''),vod_remarks:'Open-license / public-domain catalog',vod_content:'Review rights and attribution: https://biskyt.github.io/legalFreeIPTVplaylist/credits.html',vod_play_from:'direct',vod_play_url:'Play$'+url});}
- let list=entries;const selected=params.get('ids'),t=params.get('t'),wd=(params.get('wd')||'').trim().toLowerCase();
- if(selected){const wanted=new Set(selected.split(',').slice(0,100));list=list.filter(x=>wanted.has(x.vod_id));}if(t)list=list.filter(x=>x.type_id===t);if(wd)list=list.filter(x=>x.vod_name.toLowerCase().includes(wd));
- const pg=Math.max(1,Math.min(100000,Number.parseInt(params.get('pg')||params.get('page')||'1',10)||1)),total=list.length;
- return {code:1,msg:'OK',page:pg,pagecount:Math.ceil(total/SIZE),limit:SIZE,total,class:[...categories.values()].sort((a,b)=>a.type_name.localeCompare(b.type_name)),list:selected?list:list.slice((pg-1)*SIZE,pg*SIZE)};
-}
-export default {async fetch(request){
- const u=new URL(request.url);if(request.method!=='GET')return json({error:'GET only'},405);
- if(u.pathname==='/config.json')return json(await config(),200,'public, max-age=300');
- if(u.pathname==='/'||u.pathname==='/health')return json({name:'MyTV-SuperBox TVBox CMS aggregator',config:u.origin+'/config.json',note:'Configuration endpoint only; no video proxy or third-party code execution.'});
- if(!['/api.php/provide/vod','/api.php/provide/vod/'].includes(u.pathname))return json({error:'Not found'},404);
- try{const response=await fetch(ROOT+'vod.json',{cf:{cacheEverything:true,cacheTtl:300},signal:AbortSignal.timeout(10000)});if(!response.ok)throw Error('Catalog unavailable');return json(cms(await response.json(),u.searchParams),200,'public, max-age=300');}catch{return json({code:0,msg:'Catalog temporarily unavailable',list:[]},503);}
-}};
+const json=(d,s=200)=>new Response(JSON.stringify(d),{status:s,headers:{'Content-Type':'application/json; charset=utf-8','Cache-Control':'public, max-age=300','Access-Control-Allow-Origin':'*','X-Content-Type-Options':'nosniff'}});
+const text=(v,f='')=>typeof v==='string'?v.slice(0,160):f;
+function canon(v){try{const u=new URL(v);u.hash='';u.hostname=u.hostname.toLowerCase();u.pathname=u.pathname.replace(/\/+/g,'/').replace(/\/$/,'');u.searchParams.delete('ac');return u.toString().replace(/\?$/,'');}catch{return '';}}
+function normalize(s,n){const api=text(s?.api),id=canon(api),h=[s?.key,s?.name,api].filter(Boolean).join(' ');if(s?.type!==1||!/^https?:\/\//i.test(api)||!id||ADULT.test(h))return null;return {key:'src-'+n+'-'+text(s.key,'site').replace(/[^\w.-]/g,'-').slice(0,52),name:text(s.name,'TVBox 点播源'),type:1,api,searchable:s.searchable===0?0:1,quickSearch:s.quickSearch===0?0:1,filterable:s.filterable===1?1:0,changeable:s.changeable===1?1:0,group:text(s.group,'合并点播'),id};}
+async function config(){const results=await Promise.all(CONFIGS.map(async u=>{try{const r=await fetch(u,{cf:{cacheEverything:true,cacheTtl:900},signal:AbortSignal.timeout(7000)});return r.ok?await r.json():null;}catch{return null;}}));const seen=new Set(),sites=[];results.forEach((d,i)=>{for(const raw of(Array.isArray(d?.sites)?d.sites:[])){const s=normalize(raw,i);if(s&&!seen.has(s.id)){seen.add(s.id);const{id,...site}=s;sites.push(site);}}});return {sites,lives:LIVE.map(([name,url])=>({name,type:0,url}))};}
+export default {async fetch(request){const u=new URL(request.url);if(request.method!=='GET')return json({error:'GET only'},405);if(u.pathname==='/config.json')return json(await config());if(u.pathname==='/'||u.pathname==='/health')return json({name:'MyTV-SuperBox clean TVBox aggregator',config:u.origin+'/config.json',sources:CONFIGS.length,lives:LIVE.length});return json({error:'Not found'},404);}};
