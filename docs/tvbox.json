@@ -1,0 +1,20 @@
+{
+  "sites": [
+    {
+      "key": "mytv-public-vod",
+      "name": "MyTV 授权公开片库",
+      "type": 1,
+      "api": "https://mytv-superbox.ocs0528.workers.dev/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    }
+  ],
+  "lives": [
+    {
+      "name": "MyTV 授权直播",
+      "type": 0,
+      "url": "https://raw.githubusercontent.com/OCS0528/MyTV-SuperBox/main/docs/live.m3u"
+    }
+  ]
+}
