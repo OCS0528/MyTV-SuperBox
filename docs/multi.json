@@ -1,3 +1,376 @@
 {
-  "urls": []
+  "urls": [
+    {
+      "name": "饭太硬",
+      "url": "http://www.饭太硬.net/tv"
+    },
+    {
+      "name": "肥猫",
+      "url": "http://肥猫.net"
+    },
+    {
+      "name": "摸鱼儿",
+      "url": "http://我不是.摸鱼儿.top"
+    },
+    {
+      "name": "王二小放牛娃",
+      "url": "http://tvbox.王二小放牛娃.top"
+    },
+    {
+      "name": "王小二放牛娃新接口",
+      "url": "https://9280.kstore.vip/newwex.json"
+    },
+    {
+      "name": "哈基米",
+      "url": "https://17264.kstore.space/哈基米.png"
+    },
+    {
+      "name": "动漫城",
+      "url": "https://www.yingm.cc/dm/dm.json"
+    },
+    {
+      "name": "俊佬",
+      "url": "http://home.jundie.top:81/top98.json"
+    },
+    {
+      "name": "道长",
+      "url": "https://cdn.gitmirror.com/bb/xduo/libs/master/index.json"
+    },
+    {
+      "name": "南风",
+      "url": "https://raw.githubusercontent.com/yoursmile66/TVBox/main/XC.json"
+    },
+    {
+      "name": "菜妮丝",
+      "url": "https://tv.菜妮丝.top"
+    },
+    {
+      "name": "HG",
+      "url": "https://api.hgyx.vip/hgyx.json"
+    },
+    {
+      "name": "dxawi",
+      "url": "https://dxawi.github.io/0/0.json"
+    },
+    {
+      "name": "小盒子单仓",
+      "url": "http://xhztv.top/xhz"
+    },
+    {
+      "name": "小盒子4K",
+      "url": "http://xhztv.top/4k.json"
+    },
+    {
+      "name": "香雅情",
+      "url": "https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQTVBox.json"
+    },
+    {
+      "name": "宝盒VIP",
+      "url": "https://raw.githubusercontent.com/guot55/YGBH/main/vip2.json"
+    },
+    {
+      "name": "真心",
+      "url": "https://www.252035.xyz/z/FongMi.json"
+    },
+    {
+      "name": "高天流云",
+      "url": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/js.json"
+    },
+    {
+      "name": "分享",
+      "url": "https://raw.githubusercontent.com/maoystv/6/main/000.json"
+    },
+    {
+      "name": "短剧频道",
+      "url": "http://box.ufuzi.com/tv/qq/短剧频道/api.json"
+    },
+    {
+      "name": "东篱",
+      "url": "https://raw.githubusercontent.com/chitue/dongliTV/main/api.json"
+    },
+    {
+      "name": "嗷呜",
+      "url": "https://9763.kstore.vip/aowu.json"
+    },
+    {
+      "name": "L佬",
+      "url": "https://android.lushunming.qzz.io/json/index.json"
+    },
+    {
+      "name": "苹果CMS",
+      "url": "https://pastebin.com/raw/gtbKvnE1"
+    },
+    {
+      "name": "星光影库",
+      "url": "https://xkykmovie.com/api/tvbox/config"
+    },
+    {
+      "name": "游魂多仓",
+      "url": "https://www.iyouhun.com/tv/dc"
+    },
+    {
+      "name": "游魂多仓备份",
+      "url": "https://www.iyouhun.com/tv/yh"
+    },
+    {
+      "name": "潇洒",
+      "url": "https://9877.kstore.space/AnotherDS/api.json"
+    },
+    {
+      "name": "小盒子多仓",
+      "url": "http://xhztv.top/dc/"
+    },
+    {
+      "name": "小盒子多仓备份",
+      "url": "http://xhztv.top/DC.txt"
+    },
+    {
+      "name": "拾光",
+      "url": "http://xmbjm.fh4u.org/dc.txt"
+    },
+    {
+      "name": "游魂直播",
+      "url": "https://www.iyouhun.com/tv/zb"
+    },
+    {
+      "name": "直播电视IPV4",
+      "url": "https://live.zbds.top/tv/iptv4.txt"
+    },
+    {
+      "name": "咪咕IPTV",
+      "url": "https://develop202.github.io/migu_video/interface.txt"
+    },
+    {
+      "name": "Guovin默认",
+      "url": "https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/result.m3u"
+    },
+    {
+      "name": "Guovin IPv4",
+      "url": "https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/ipv4/result.m3u"
+    },
+    {
+      "name": "Guovin IPv6",
+      "url": "https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/ipv6/result.m3u"
+    },
+    {
+      "name": "myIPTV IPv4",
+      "url": "https://raw.githubusercontent.com/suxuang/myIPTV/refs/heads/main/ipv4.m3u"
+    },
+    {
+      "name": "myIPTV IPv6",
+      "url": "https://raw.githubusercontent.com/suxuang/myIPTV/refs/heads/main/ipv6.m3u"
+    },
+    {
+      "name": "直播电视M3U",
+      "url": "https://live.zbds.top/tv/iptv4.m3u"
+    },
+    {
+      "name": "BurningC4",
+      "url": "https://raw.githubusercontent.com/BurningC4/Chinese-IPTV/master/TV-IPV4.m3u"
+    },
+    {
+      "name": "茶客",
+      "url": "https://raw.githubusercontent.com/vamoschuck/TV/main/M3U"
+    },
+    {
+      "name": "直播电视TXT",
+      "url": "https://live.zbds.top/tv/iptv6.txt"
+    },
+    {
+      "name": "直播电视M3U",
+      "url": "https://live.zbds.top/tv/iptv6.m3u"
+    },
+    {
+      "name": "范明明",
+      "url": "https://raw.githubusercontent.com/fanmingming/live/main/tv/m3u/ipv6.m3u"
+    },
+    {
+      "name": "范明明镜像",
+      "url": "https://live.fanmingming.cn/tv/m3u/ipv6.m3u"
+    },
+    {
+      "name": "YueChan",
+      "url": "https://raw.githubusercontent.com/YueChan/Live/main/IPTV.m3u"
+    },
+    {
+      "name": "Kimentanm",
+      "url": "https://raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u"
+    },
+    {
+      "name": "BigBigGrandG",
+      "url": "https://raw.githubusercontent.com/BigBigGrandG/IPTV-URL/release/Gather.m3u"
+    },
+    {
+      "name": "YanG",
+      "url": "https://raw.githubusercontent.com/YanG-1989/m3u/main/Gather.m3u"
+    },
+    {
+      "name": "JackTV",
+      "url": "https://php.946985.filegear-sg.me/jackTV.m3u"
+    },
+    {
+      "name": "iptv-org全球",
+      "url": "https://iptv-org.github.io/iptv/index.m3u"
+    },
+    {
+      "name": "EPG中国大陆",
+      "url": "https://epg.pw/test_channels.m3u"
+    },
+    {
+      "name": "EPG香港",
+      "url": "https://epg.pw/test_channels_hong_kong.m3u"
+    },
+    {
+      "name": "EPG澳门",
+      "url": "https://epg.pw/test_channels_macau.m3u"
+    },
+    {
+      "name": "EPG台湾",
+      "url": "https://epg.pw/test_channels_taiwan.m3u"
+    },
+    {
+      "name": "iptv-org台湾",
+      "url": "https://iptv-org.github.io/iptv/countries/tw.m3u"
+    },
+    {
+      "name": "EPG新加坡",
+      "url": "https://epg.pw/test_channels_singapore.m3u"
+    },
+    {
+      "name": "EPG马来西亚",
+      "url": "https://epg.pw/test_channels_malaysia.m3u"
+    },
+    {
+      "name": "Free-TV",
+      "url": "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlist.m3u8"
+    },
+    {
+      "name": "裤佬线路",
+      "url": "https://raw.githubusercontent.com/Jsnzkpg/Jsnzkpg/Jsnzkpg/Jsnzkpg"
+    },
+    {
+      "name": "幸福年年",
+      "url": "http://150.158.52.248/tgyg/bbm.json"
+    },
+    {
+      "name": "宝盒",
+      "url": "http://宝盒接口.top"
+    },
+    {
+      "name": "饭太硬2线",
+      "url": "http://www.饭太硬.cc/tv"
+    },
+    {
+      "name": "饭太硬3线",
+      "url": "http://www.饭太硬.art/tv"
+    },
+    {
+      "name": "饭太硬5线",
+      "url": "http://fty.888484.xyz/tv"
+    },
+    {
+      "name": "饭太硬6线",
+      "url": "http://fty.333232.xyz/tv"
+    },
+    {
+      "name": "嗷呜",
+      "url": "http://www.英格里希嗷呜.top/tv"
+    },
+    {
+      "name": "王二小",
+      "url": "https://9280.kstore.vip/aiwex.json"
+    },
+    {
+      "name": "王二小2线",
+      "url": "https://9280.kstore.space/aiwex.json"
+    },
+    {
+      "name": "摸鱼6线",
+      "url": "http://fish.y456y.com"
+    },
+    {
+      "name": "老张",
+      "url": "https://zhangqun1818.serv00.net/zq/api.json"
+    },
+    {
+      "name": "挺好",
+      "url": "https://ztha.top/TVBox/thdjk.json"
+    },
+    {
+      "name": "小马",
+      "url": "https://szyyds.cn/tv/x.json"
+    },
+    {
+      "name": "周J",
+      "url": "https://gh-proxy.com/raw.githubusercontent.com/zhoujck/config/main/box"
+    },
+    {
+      "name": "小米",
+      "url": "https://gh-proxy.org/raw.githubusercontent.com/ggrrttyyiii/CatVodSpider/refs/heads/main/json/demo.json"
+    },
+    {
+      "name": "心魔",
+      "url": "https://gh-proxy.com/raw.githubusercontent.com/yw88075/tvbox/main/yw.json"
+    },
+    {
+      "name": "clun",
+      "url": "https://clun.top/box.json"
+    },
+    {
+      "name": "夏夏影视",
+      "url": "https://11405.kstore.space/xiaye/qk4k.json"
+    },
+    {
+      "name": "凯弟3线",
+      "url": "https://jihulab.com/jyqhkd/kd/-/raw/main/kai.json"
+    },
+    {
+      "name": "东篱",
+      "url": "https://chigua.eu.org"
+    },
+    {
+      "name": "真六",
+      "url": "https://cccimg.com/down.php/7d1f30263b3f2bf3deda2d7faeef4844.zhen6"
+    },
+    {
+      "name": "天神",
+      "url": "https://gh-proxy.com/raw.githubusercontent.com/IY-CPU/IY/main/天神IY.png"
+    },
+    {
+      "name": "健康家用",
+      "url": "https://gitlab.com/noimank/tvbox/-/raw/main/tvbox1.json"
+    },
+    {
+      "name": "FongMI线路",
+      "url": "https://gh-proxy.com/raw.githubusercontent.com//gaotianliuyun/gao/master/0827.json"
+    },
+    {
+      "name": "高天流云_XYQ",
+      "url": "https://gh-proxy.com/raw.githubusercontent.com/gaotianliuyun/gao/master/XYQ.json"
+    },
+    {
+      "name": "凯弟1线",
+      "url": "https://jihulab.com/jyqhkd1/kai/-/raw/main/机缘巧盒凯弟.json"
+    },
+    {
+      "name": "香雅情",
+      "url": "https://play.iptv365.org/香雅情/api.json"
+    },
+    {
+      "name": "摸鱼5线",
+      "url": "http://www.y456y.com"
+    },
+    {
+      "name": "嗷呜3线",
+      "url": "http://itv666.cc/aowu/config.webp"
+    },
+    {
+      "name": "潇洒",
+      "url": "https://9877.kstore.space/sun.json"
+    },
+    {
+      "name": "X4少儿频道",
+      "url": "https://0.wudaozhe.net/5/tv少儿.json"
+    }
+  ]
 }
