@@ -2,11 +2,11 @@
   {
     "name": "VOA Chinese TV",
     "status": "manifest_reachable",
-    "seconds": 0.157
+    "seconds": 0.043
   },
   {
     "name": "VOA Persian TV",
     "status": "manifest_reachable",
-    "seconds": 0.034
+    "seconds": 0.307
   }
 ]
