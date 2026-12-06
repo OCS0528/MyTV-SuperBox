@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-06T00:13:11.484641+00:00",
+  "updated_utc": "2026-12-06T07:48:36.008988+00:00",
   "published": true,
   "unique_urls": 2,
   "sources": [
@@ -18,12 +18,12 @@
     {
       "name": "VOA Chinese TV",
       "status": "manifest_reachable",
-      "seconds": 0.043
+      "seconds": 0.307
     },
     {
       "name": "VOA Persian TV",
       "status": "manifest_reachable",
-      "seconds": 0.307
+      "seconds": 0.04
     }
   ],
   "verified_count": 2,
